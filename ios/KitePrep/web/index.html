@@ -11,18 +11,22 @@
    Practice opens as a focused sheet; on wide screens reading passages split passage | question like the real tests.
    Motion: anything inside a .play container animates once, in document order (JS numbers the pieces). */
 :root{
-  --bg:#F2F7FF; --surface:#FFFFFF; --sunken:#E9F1FC; --ink:#10233F; --muted:#4F6480; --rule:#DCE7F5;
-  --brand:#1A66DB; --brand-2:#1556B9; --brand-soft:#E5EFFF; --brand-soft-2:#D8E7FF; --brand-ink:#FFFFFF; --edge:#C5D5EA;
-  --pencil:#1A66DB; --pencil-soft:#E5EFFF; --pencil-ink:#1556B9;
-  --btn:#1A66DB; --btn-ink:#FFFFFF; --mark:#1A66DB; --mark-ink:#FFFFFF; --btn-glow:rgba(26,102,219,.28);
-  --good:#0F7A4A; --good-2:#1F9D63; --good-soft:#E4F7EE; --bad:#C2412A; --bad-soft:#FFEDE7; --warn:#8A5A00; --warn-soft:#FFF4D6;
-  --focus:#1A66DB; --scrim:rgba(10,20,40,.46); --on-bad:#FFFFFF;
-  --hi:#FFE27A; --ca:#1A66DB; --cb:#A23BC4; --shadow:rgba(16,35,63,.10);
-  --card-sh:0 6px 18px rgba(16,35,63,.07); --card-sh-lg:0 14px 34px rgba(16,35,63,.12); --card-line:transparent;
-  --sky:#CFE6FF; --sky-ink:#10233F; --sky-muted:#3C5371; --sky-btn:rgba(255,255,255,.8); --seg-track:rgba(255,255,255,.6);
-  --hill-1:#BFE5CC; --hill-2:#A3D7B5; --sun:#FFE18C; --sun-halo:rgba(255,225,140,.35); --sun-halo-2:rgba(255,225,140,.14);
-  --sun-op:1; --night-op:0; --string:rgba(255,255,255,.9); --cloud:#FFFFFF; --cloud-op:1;
-  --kite-a:#FF6B5A; --kite-b:#FFC93C; --kite-c:#1A66DB; --flame:#FF6B5A; --flame-soft:#FFF0EB; --flame-ink:#B8321C; --xp:#FFC93C; --xp-ink:#3D2A00;
+  --bg:#FBF6EF; --surface:#FFFFFF; --sunken:#F3EBE1; --ink:#221A26; --muted:#665B69; --rule:#EADFD3;
+  --brand:#6A40D8; --brand-2:#5A32C2; --brand-soft:#EFE9FF; --brand-soft-2:#E3D8FF; --brand-ink:#FFFFFF; --edge:#D9CBBE;
+  --pencil:#6A40D8; --pencil-soft:#EFE9FF; --pencil-ink:#5A32C2;
+  --btn:#6A40D8; --btn-ink:#FFFFFF; --mark:#6A40D8; --mark-ink:#FFFFFF; --btn-glow:rgba(106,64,216,.26);
+  --good:#127A49; --good-2:#1E9A5E; --good-soft:#E3F6EC; --bad:#C2412A; --bad-soft:#FFEDE7; --warn:#8A5A00; --warn-soft:#FFF3D6;
+  --focus:#6A40D8; --scrim:rgba(24,16,30,.46); --on-bad:#FFFFFF;
+  --hi:#FFE27A; --ca:#6A40D8; --cb:#B5307F; --shadow:rgba(34,26,38,.10);
+  --card-sh:0 6px 18px rgba(34,26,38,.07); --card-sh-lg:0 14px 34px rgba(34,26,38,.12); --card-line:transparent;
+  --sky:#F6E9DA; --sky-ink:#221A26; --sky-muted:#665B69; --sky-btn:rgba(255,255,255,.78); --seg-track:rgba(255,255,255,.72);
+  --hill-1:#E7CFB0; --hill-2:#DDBF9B; --sun:#FFD873; --sun-halo:rgba(255,216,115,.35); --sun-halo-2:rgba(255,216,115,.14);
+  --sun-op:1; --night-op:0; --string:rgba(34,26,38,.35); --cloud:#FFFFFF; --cloud-op:1;
+  --kite-a:#FF6B5A; --kite-b:#FFC93C; --kite-c:#6A40D8; --flame:#FF6B5A; --flame-soft:#FFF0EB; --flame-ink:#B8321C; --xp:#FFC93C; --xp-ink:#3D2A00;
+  --wall:#F6E9DA; --wall-2:#FBF3E9; --floor:#E8D1B3; --floor-2:#D9BC97; --post:#D8B27F; --post-2:#C39457; --carpet:#B9A6E8; --carpet-2:#9A82DC;
+  --win-sky:#CFE6FF; --win-frame:#FFFFFF;
+  --fur:#1C1720; --fur-2:#2E2734; --rim:transparent; --ear:#F2A7B8; --eye:#F4C430; --nose:#F29BB0; --mouth:#5A4E62; --whisker:#B4AABE; --eye-glow:none;
+  --yarn:#FF6B5A; --yarn-2:#CF4334; --laser:#FF2B2B; --mug:#FFFFFF; --mug-2:#6A40D8;
   --f-ui:'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
   --f-read:'Source Serif 4', Georgia, 'Times New Roman', serif;
   --f-mono:'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
@@ -30,31 +34,39 @@
   --r:12px; --rs:1; --gap:.42s; --lead:.15s;
 }
 @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
-  --bg:#0A1426; --surface:#132139; --sunken:#1A2B48; --ink:#EAF1FF; --muted:#9DB0CC; --rule:#24375A;
-  --brand:#6EA0FF; --brand-2:#93B9FF; --brand-soft:#1A2F57; --brand-soft-2:#223B6B; --brand-ink:#0A1426; --edge:#34507D;
-  --pencil:#6EA0FF; --pencil-soft:#1A2F57; --pencil-ink:#A9C6FF;
-  --btn:#6EA0FF; --btn-ink:#0A1426; --mark:#6EA0FF; --mark-ink:#0A1426; --btn-glow:rgba(0,0,0,.35);
+  --bg:#110E17; --surface:#1B1724; --sunken:#252030; --ink:#F2ECF7; --muted:#ADA3B8; --rule:#2E2839;
+  --brand:#B59CFF; --brand-2:#C9B6FF; --brand-soft:#2A2342; --brand-soft-2:#342B52; --brand-ink:#140F1E; --edge:#3E3650;
+  --pencil:#B59CFF; --pencil-soft:#2A2342; --pencil-ink:#D2C2FF;
+  --btn:#B59CFF; --btn-ink:#140F1E; --mark:#B59CFF; --mark-ink:#140F1E; --btn-glow:rgba(0,0,0,.35);
   --good:#4BD69A; --good-2:#2FBF7F; --good-soft:#10301F; --bad:#FF8A73; --bad-soft:#3A1C17; --warn:#F2C35B; --warn-soft:#33270C;
-  --focus:#93B9FF; --scrim:rgba(0,0,0,.6); --on-bad:#0A1426;
-  --hi:#5B4A12; --ca:#6EA0FF; --cb:#D99BF0; --shadow:rgba(0,0,0,.4);
-  --card-sh:0 1px 2px rgba(0,0,0,.35); --card-sh-lg:0 14px 34px rgba(0,0,0,.45); --card-line:#1F3254;
-  --sky:#10244A; --sky-ink:#EAF1FF; --sky-muted:#A9BCDA; --sky-btn:rgba(255,255,255,.1); --seg-track:rgba(255,255,255,.16);
-  --hill-1:#143553; --hill-2:#0F2A43; --sun:#F4F1E2; --sun-halo:transparent; --sun-halo-2:transparent;
-  --sun-op:0; --night-op:1; --string:rgba(255,255,255,.55); --cloud:#2A4370; --cloud-op:.7;
-  --kite-a:#FF7A69; --kite-b:#FFD25C; --kite-c:#6EA0FF; --flame:#FF8A73; --flame-soft:#3A1C17; --flame-ink:#FFB4A3; --xp:#FFD25C; --xp-ink:#2B1E00; color-scheme:dark } }
+  --focus:#C9B6FF; --scrim:rgba(0,0,0,.6); --on-bad:#140F1E;
+  --hi:#5B4A12; --ca:#B59CFF; --cb:#F09BD0; --shadow:rgba(0,0,0,.4);
+  --card-sh:0 1px 2px rgba(0,0,0,.35); --card-sh-lg:0 14px 34px rgba(0,0,0,.45); --card-line:#2A2436;
+  --sky:#1B1630; --sky-ink:#F2ECF7; --sky-muted:#B3A9C2; --sky-btn:rgba(255,255,255,.1); --seg-track:rgba(255,255,255,.16);
+  --hill-1:#2A2236; --hill-2:#231C2E; --sun:#F4F1E2; --sun-halo:transparent; --sun-halo-2:transparent;
+  --sun-op:0; --night-op:1; --string:rgba(255,255,255,.4); --cloud:#2E2747; --cloud-op:.7;
+  --kite-a:#FF7A69; --kite-b:#FFD25C; --kite-c:#B59CFF; --flame:#FF8A73; --flame-soft:#3A1C17; --flame-ink:#FFB4A3; --xp:#FFD25C; --xp-ink:#2B1E00;
+  --wall:#1B1630; --wall-2:#221C3A; --floor:#2A2236; --floor-2:#352B44; --post:#6B5640; --post-2:#54432E; --carpet:#4B3B78; --carpet-2:#3D2F66;
+  --win-sky:#0F1B3D; --win-frame:#2E2747;
+  --fur:#0E0B12; --fur-2:#211B28; --rim:#4A4060; --ear:#E79AAE; --eye:#FFD34D; --nose:#E890A6; --mouth:#6B5E75; --whisker:#8E84A0; --eye-glow:drop-shadow(0 0 4px rgba(255,211,77,.8));
+  --yarn:#FF7A69; --yarn-2:#E0584A; --laser:#FF4545; --mug:#2E2747; --mug-2:#B59CFF; color-scheme:dark } }
 :root[data-theme="dark"]{
-  --bg:#0A1426; --surface:#132139; --sunken:#1A2B48; --ink:#EAF1FF; --muted:#9DB0CC; --rule:#24375A;
-  --brand:#6EA0FF; --brand-2:#93B9FF; --brand-soft:#1A2F57; --brand-soft-2:#223B6B; --brand-ink:#0A1426; --edge:#34507D;
-  --pencil:#6EA0FF; --pencil-soft:#1A2F57; --pencil-ink:#A9C6FF;
-  --btn:#6EA0FF; --btn-ink:#0A1426; --mark:#6EA0FF; --mark-ink:#0A1426; --btn-glow:rgba(0,0,0,.35);
+  --bg:#110E17; --surface:#1B1724; --sunken:#252030; --ink:#F2ECF7; --muted:#ADA3B8; --rule:#2E2839;
+  --brand:#B59CFF; --brand-2:#C9B6FF; --brand-soft:#2A2342; --brand-soft-2:#342B52; --brand-ink:#140F1E; --edge:#3E3650;
+  --pencil:#B59CFF; --pencil-soft:#2A2342; --pencil-ink:#D2C2FF;
+  --btn:#B59CFF; --btn-ink:#140F1E; --mark:#B59CFF; --mark-ink:#140F1E; --btn-glow:rgba(0,0,0,.35);
   --good:#4BD69A; --good-2:#2FBF7F; --good-soft:#10301F; --bad:#FF8A73; --bad-soft:#3A1C17; --warn:#F2C35B; --warn-soft:#33270C;
-  --focus:#93B9FF; --scrim:rgba(0,0,0,.6); --on-bad:#0A1426;
-  --hi:#5B4A12; --ca:#6EA0FF; --cb:#D99BF0; --shadow:rgba(0,0,0,.4);
-  --card-sh:0 1px 2px rgba(0,0,0,.35); --card-sh-lg:0 14px 34px rgba(0,0,0,.45); --card-line:#1F3254;
-  --sky:#10244A; --sky-ink:#EAF1FF; --sky-muted:#A9BCDA; --sky-btn:rgba(255,255,255,.1); --seg-track:rgba(255,255,255,.16);
-  --hill-1:#143553; --hill-2:#0F2A43; --sun:#F4F1E2; --sun-halo:transparent; --sun-halo-2:transparent;
-  --sun-op:0; --night-op:1; --string:rgba(255,255,255,.55); --cloud:#2A4370; --cloud-op:.7;
-  --kite-a:#FF7A69; --kite-b:#FFD25C; --kite-c:#6EA0FF; --flame:#FF8A73; --flame-soft:#3A1C17; --flame-ink:#FFB4A3; --xp:#FFD25C; --xp-ink:#2B1E00; color-scheme:dark }
+  --focus:#C9B6FF; --scrim:rgba(0,0,0,.6); --on-bad:#140F1E;
+  --hi:#5B4A12; --ca:#B59CFF; --cb:#F09BD0; --shadow:rgba(0,0,0,.4);
+  --card-sh:0 1px 2px rgba(0,0,0,.35); --card-sh-lg:0 14px 34px rgba(0,0,0,.45); --card-line:#2A2436;
+  --sky:#1B1630; --sky-ink:#F2ECF7; --sky-muted:#B3A9C2; --sky-btn:rgba(255,255,255,.1); --seg-track:rgba(255,255,255,.16);
+  --hill-1:#2A2236; --hill-2:#231C2E; --sun:#F4F1E2; --sun-halo:transparent; --sun-halo-2:transparent;
+  --sun-op:0; --night-op:1; --string:rgba(255,255,255,.4); --cloud:#2E2747; --cloud-op:.7;
+  --kite-a:#FF7A69; --kite-b:#FFD25C; --kite-c:#B59CFF; --flame:#FF8A73; --flame-soft:#3A1C17; --flame-ink:#FFB4A3; --xp:#FFD25C; --xp-ink:#2B1E00;
+  --wall:#1B1630; --wall-2:#221C3A; --floor:#2A2236; --floor-2:#352B44; --post:#6B5640; --post-2:#54432E; --carpet:#4B3B78; --carpet-2:#3D2F66;
+  --win-sky:#0F1B3D; --win-frame:#2E2747;
+  --fur:#0E0B12; --fur-2:#211B28; --rim:#4A4060; --ear:#E79AAE; --eye:#FFD34D; --nose:#E890A6; --mouth:#6B5E75; --whisker:#8E84A0; --eye-glow:drop-shadow(0 0 4px rgba(255,211,77,.8));
+  --yarn:#FF7A69; --yarn-2:#E0584A; --laser:#FF4545; --mug:#2E2747; --mug-2:#B59CFF; color-scheme:dark }
 :root[data-size="lg"]{ --rs:1.14 }
 
 *{box-sizing:border-box}
@@ -1309,7 +1321,264 @@ body.vtopen{overflow:hidden}
 .listhead .acts{display:flex;gap:8px;flex-wrap:wrap;font-size:inherit;color:inherit}
 .listhead .acts .btn svg{width:15px;height:15px}
 .vtrow .eql.cont{padding-top:0}
+/* ================= Aggie + learning tools ================= */
+/* ---------- Aggie: a standard black cat. Light = a cozy room by day, dark = the same room at night (her eyes glow). */
+.brand svg.kite{box-shadow:0 2px 6px rgba(74,40,170,.28)}
+.aggie{overflow:visible}
+.aggie .fur{fill:var(--fur)}
+.aggie .paw{fill:var(--fur-2)}
+.aggie .fur,.aggie .paw{stroke:var(--rim);stroke-width:1.6;paint-order:stroke}
+.aggie .sheen{fill:none;stroke:var(--fur-2);stroke-width:5;stroke-linecap:round}
+.aggie .ear,.aghead .ear{fill:var(--ear)}
+.aggie .iris,.aghead .iris{fill:var(--eye)}
+.aggie .pupil ellipse,.aghead .slit{fill:#160F1A}
+.aggie .pupil{transform:translate(var(--px,0px),var(--py,0px));transition:transform .12s ease-out}
+.aggie .shine{fill:#FFFDF3}
+.aggie .nose,.aghead .nose{fill:var(--nose)}
+.aggie .mouth{fill:none;stroke:var(--mouth);stroke-width:1.6;stroke-linecap:round}
+.aggie .wh{fill:none;stroke:var(--whisker);stroke-width:1.3;stroke-linecap:round}
+.aggie .lid{fill:none;stroke:var(--eye);stroke-width:3;stroke-linecap:round}
+.aggie .tailp{fill:none;stroke:var(--fur);stroke-width:11;stroke-linecap:round}
+.aggie .tailr{fill:none;stroke:var(--rim);stroke-width:14.2;stroke-linecap:round}
+.aggie .eyes{filter:var(--eye-glow)}
+.aggie .zzz text{font:800 15px var(--f-display);fill:var(--muted)}
+.aggie .hat path,.aggie .hat circle{stroke:none}
+.aghead{overflow:visible}
+.aghead .fur{fill:var(--fur);stroke:var(--rim);stroke-width:2;paint-order:stroke}
+@media (prefers-reduced-motion:no-preference){
+  html:not([data-motion="off"]) .aggie .tail{transform-origin:96px 140px;animation:agTail 3.2s ease-in-out infinite}
+  html:not([data-motion="off"]) .aggie.sleep .tail{transform-origin:118px 134px;animation:agTailS 5s ease-in-out infinite}
+  html:not([data-motion="off"]) .aggie .eyes{transform-box:fill-box;transform-origin:center;animation:agBlink 5.2s infinite}
+  html:not([data-motion="off"]) .aggie.sleep .eyes{animation:none}
+  html:not([data-motion="off"]) .aggie.sleep .fur{animation:agBreathe 3.6s ease-in-out infinite;transform-box:fill-box;transform-origin:center bottom}
+  html:not([data-motion="off"]) .aggie .zzz text{animation:agZ 3s ease-in-out infinite;opacity:0}
+  html:not([data-motion="off"]) .aggie .zzz text:nth-child(2){animation-delay:.9s}
+  html:not([data-motion="off"]) .aggie .zzz text:nth-child(3){animation-delay:1.8s}
+}
+html[data-motion="on"] .aggie .tail{transform-origin:96px 140px;animation:agTail 3.2s ease-in-out infinite}
+html[data-motion="on"] .aggie .eyes{transform-box:fill-box;transform-origin:center;animation:agBlink 5.2s infinite}
+@media (prefers-reduced-motion:reduce){.aggie .zzz text{opacity:.8}}
+html[data-motion="off"] .aggie .zzz text{opacity:.8}
+@keyframes agTail{0%,100%{transform:rotate(0)}50%{transform:rotate(-9deg)}}
+@keyframes agTailS{0%,100%{transform:rotate(0)}50%{transform:rotate(4deg)}}
+@keyframes agBlink{0%,93%,100%{transform:scaleY(1)}95.5%{transform:scaleY(.08)}}
+@keyframes agBreathe{0%,100%{transform:scaleY(1)}50%{transform:scaleY(1.035)}}
+@keyframes agZ{0%{opacity:0;transform:translate(0,4px)}30%{opacity:1}100%{opacity:0;transform:translate(6px,-10px)}}
 
+/* home: Aggie's room */
+.cathero{position:relative;overflow:hidden;height:318px;background:linear-gradient(180deg,var(--wall-2),var(--wall) 70%);color:var(--sky-ink);border-radius:0 0 34px 34px;isolation:isolate;user-select:none;-webkit-user-select:none}
+@media (min-width:900px){.cathero{max-width:58rem;margin:18px auto 0;border-radius:30px}}
+.cathero .win{position:absolute;right:6%;top:20px;width:34%;max-width:190px;height:112px;border-radius:14px 14px 6px 6px;background:var(--win-sky);border:6px solid var(--win-frame);overflow:hidden}
+.cathero .win{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.cathero .win::after{content:"";position:absolute;left:50%;top:0;bottom:0;width:5px;margin-left:-2.5px;background:var(--win-frame)}
+.cathero .win .sun{position:absolute;right:12px;top:12px;width:34px;height:34px;border-radius:50%;background:var(--sun);opacity:var(--sun-op);box-shadow:0 0 0 8px var(--sun-halo)}
+.cathero .win .moon{position:absolute;right:14px;top:12px;width:28px;height:28px;border-radius:50%;opacity:var(--night-op);box-shadow:-8px -3px 0 0 #F4F1E2 inset}
+.cathero .win .st{position:absolute;width:2px;height:2px;border-radius:50%;background:#FFFFFF;opacity:var(--night-op)}
+.cathero .win .cl{position:absolute;left:10px;top:54px;width:48px;height:15px;border-radius:8px;background:#FFFFFF;opacity:calc(var(--sun-op) * .9)}
+.cathero .sill{position:absolute;right:calc(6% - 8px);top:126px;width:calc(34% + 16px);max-width:206px;height:8px;border-radius:4px;background:var(--win-frame)}
+.cathero .floor{position:absolute;left:0;right:0;bottom:0;height:72px;background:var(--floor);border-top:4px solid var(--floor-2)}
+.cathero .tree{position:absolute;left:58%;bottom:66px;width:150px;height:190px;pointer-events:none}
+@media (min-width:600px){.cathero .tree{left:auto;right:12%}}
+@media (min-width:900px){.cathero .win{right:31%}.cathero .sill{right:calc(31% - 8px)}}
+.cathero .tree svg{display:block;width:150px;height:190px}
+.tree .post{fill:var(--post)}
+.tree .rope{stroke:var(--post-2);stroke-width:2}
+.tree .plat{fill:var(--carpet)}
+.tree .plat2,.tree .base{fill:var(--carpet-2)}
+.tree .treat{fill:var(--yarn)}
+.tree .treat2{fill:var(--kite-b)}
+.cathero .agw{position:absolute;width:74px;height:80px;border:0;background:none;padding:0;cursor:pointer;z-index:1;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.cathero .agw svg{width:74px;height:80px;display:block;transform-origin:50% 100%}
+.cathero .agw:focus-visible{outline-offset:4px;border-radius:12px}
+.cathero .copy{position:absolute;left:max(20px,env(safe-area-inset-left,0px));top:18px;width:min(52%,300px);display:grid;gap:6px;z-index:2;pointer-events:none}
+.cathero .copy .hi{font-size:15px;font-weight:650;color:var(--sky-muted)}
+.cathero .copy h1{font:800 29px/1.04 var(--f-display);letter-spacing:-.02em;color:var(--sky-ink)}
+.cathero .copy p{margin:0;font-size:15px;line-height:1.35;color:var(--sky-muted)}
+@media (max-width:360px){.cathero .copy h1{font-size:25px}}
+.cathero .yarn{position:absolute;left:26px;top:224px;width:34px;height:34px;border:0;padding:0;background:none;cursor:grab;touch-action:none;z-index:3;-webkit-tap-highlight-color:transparent}
+.cathero .yarn svg{width:34px;height:34px;display:block;pointer-events:none}
+.cathero .yarn.drag{cursor:grabbing}
+.yarn .b{fill:var(--yarn)}
+.yarn .l{fill:none;stroke:var(--yarn-2);stroke-width:2;stroke-linecap:round}
+.yarn .t{fill:none;stroke:var(--yarn);stroke-width:2.2;stroke-linecap:round}
+.agbub{position:absolute;z-index:4;padding:6px 11px;border-radius:14px 14px 14px 4px;background:var(--surface);color:var(--ink);font:700 13px/1.2 var(--f-ui);box-shadow:0 6px 16px var(--shadow);white-space:nowrap;pointer-events:none;animation:agBub 2.2s ease-out both}
+@keyframes agBub{0%{opacity:0;transform:translateY(6px) scale(.9)}12%,80%{opacity:1;transform:none}100%{opacity:0;transform:translateY(-6px)}}
+.agheart{position:absolute;z-index:4;width:18px;height:18px;pointer-events:none;color:#FF5C8A;animation:agHeart 1.4s ease-out both}
+.agheart svg{width:100%;height:100%;display:block}
+@keyframes agHeart{0%{opacity:0;transform:translate(0,0) scale(.6)}20%{opacity:1}100%{opacity:0;transform:translate(var(--dx,0px),-60px) scale(1.1)}}
+.agw.purr svg{animation:agPurr .35s linear 3}
+@keyframes agPurr{0%,100%{transform:translateX(0)}25%{transform:translateX(-1.2px) rotate(-1deg)}75%{transform:translateX(1.2px) rotate(1deg)}}
+.agw.pounce svg{animation:agPounce .7s cubic-bezier(.3,.7,.3,1)}
+@keyframes agPounce{0%{transform:none}30%{transform:scaleY(.86) scaleX(1.08)}60%{transform:translateY(-26px) rotate(-6deg)}100%{transform:none}}
+.agw.wiggle svg{animation:agWiggle .9s ease-in-out}
+@keyframes agWiggle{0%,100%{transform:none}20%,60%{transform:rotate(-4deg) translateX(-2px)}40%,80%{transform:rotate(4deg) translateX(2px)}}
+.laser{position:fixed;z-index:60;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;background:var(--laser);box-shadow:0 0 8px 3px rgba(255,45,45,.55),0 0 22px 8px rgba(255,45,45,.22);pointer-events:none;left:0;top:0}
+.paws{position:fixed;left:0;right:0;bottom:calc(84px + env(safe-area-inset-bottom,0px));height:40px;z-index:55;pointer-events:none}
+@media (min-width:900px){.paws{bottom:24px}}
+.paws i{position:absolute;bottom:0;width:22px;height:22px;opacity:0;color:var(--ink);animation:pawStep 2.6s ease-out forwards}
+.paws i svg{width:100%;height:100%;display:block}
+@keyframes pawStep{0%{opacity:0}10%,70%{opacity:.55}100%{opacity:0}}
+.mugknock{position:absolute;right:62px;top:-2px;width:46px;height:40px;pointer-events:none;z-index:3}
+.mugknock .mug{position:absolute;right:0;top:12px;width:22px;height:22px;animation:mugFall 1.5s cubic-bezier(.5,0,.75,0) .55s both}
+.mugknock .mug svg,.mugknock .pawk svg{width:100%;height:100%;display:block}
+.mugknock .pawk{position:absolute;right:16px;top:-28px;width:26px;height:40px;animation:pawSwipe 1.1s ease-in-out both}
+@keyframes mugFall{0%{transform:none}25%{transform:translate(10px,-4px) rotate(30deg)}100%{transform:translate(40px,120px) rotate(200deg);opacity:0}}
+@keyframes pawSwipe{0%{transform:translateY(-30px)}35%{transform:translateY(0) rotate(0)}55%{transform:translateY(0) translateX(10px) rotate(-12deg)}100%{transform:translateY(-34px)}}
+.segkite{width:28px;height:26px;margin-left:-14px;bottom:6px}
+.segkite svg.aghead{width:28px;height:26px;animation:agHop 2.4s ease-in-out infinite}
+@keyframes agHop{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+.empty .agnap{display:block;width:110px;height:92px;margin:0 auto 6px}
+/* ---------- today's plan (Kaplan / Test Innovators study plan, Khan "up next") */
+.plan{display:grid;gap:8px;margin-top:2px}
+.plan .ph{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:13px;font-weight:650;color:var(--muted)}
+.plan .ph b{color:var(--ink)}
+.plan .ph button{background:none;border:0;padding:4px 0;color:var(--brand);font-weight:700;cursor:pointer}
+.pstep{display:flex;align-items:center;gap:12px;width:100%;min-height:58px;padding:10px 12px;border-radius:16px;border:1.5px solid var(--rule);background:var(--surface);text-align:left;cursor:pointer;color:var(--ink)}
+.pstep:hover{border-color:var(--brand)}
+.pstep .pk{display:grid;place-items:center;width:28px;height:28px;flex:0 0 auto;border-radius:50%;border:2px solid var(--edge);color:transparent}
+.pstep .pk svg{width:15px;height:15px}
+.pstep.done .pk{background:var(--good-2);border-color:var(--good-2);color:#FFFFFF}
+.pstep .pt{flex:1;min-width:0;display:grid;gap:1px}
+.pstep .pt b{font-size:15px;line-height:1.25}
+.pstep .pt small{font-size:12.5px;color:var(--muted)}
+.pstep.done .pt b{text-decoration:line-through;text-decoration-color:var(--muted);color:var(--muted)}
+.pstep .pmin{font-size:12px;font-weight:700;color:var(--muted);flex:0 0 auto}
+.pstep.now{border-color:var(--brand);background:var(--brand-soft)}
+.satdate{font-size:13px;color:var(--muted);display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.satdate b{color:var(--ink)}
+.satdate button{background:none;border:0;padding:0;color:var(--brand);font-weight:700;cursor:pointer}
+.resume{display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:18px;background:var(--brand);color:var(--btn-ink);border:0;width:100%;text-align:left;cursor:pointer;box-shadow:0 10px 24px var(--btn-glow)}
+.resume b{display:block;font-size:15.5px}
+.resume small{display:block;font-size:12.5px;opacity:.9}
+.resume svg{width:22px;height:22px;margin-left:auto;flex:0 0 auto}
+
+/* question of the day (College Board's Daily Practice app, OnePrep) */
+.qotd{display:flex;align-items:center;gap:12px;margin-top:12px;padding:14px;border-radius:22px;background:var(--surface);border:1px solid var(--card-line);box-shadow:var(--card-sh)}
+.qotd .qd{display:grid;place-items:center;width:44px;height:44px;border-radius:14px;background:var(--warn-soft);color:var(--warn);font:800 13px/1 var(--f-display);flex:0 0 auto;text-align:center}
+.qotd .qd b{display:block;font-size:18px}
+.qotd .qt{flex:1;min-width:0;display:grid;gap:2px}
+.qotd .qt b{font-size:15px}
+.qotd .qt small{font-size:12.5px;color:var(--muted)}
+.qotd .qr{font-weight:800;font-size:13px;padding:6px 10px;border-radius:12px}
+.qotd .qr.ok{background:var(--good-soft);color:var(--good)}
+.qotd .qr.no{background:var(--bad-soft);color:var(--bad)}
+
+/* mastery map (Khan Academy mastery levels) */
+.mlegend{display:flex;flex-wrap:wrap;gap:6px 12px;margin:6px 0 12px;font-size:12px;color:var(--muted)}
+.mlegend span{display:inline-flex;align-items:center;gap:6px}
+.msq{display:inline-block;width:14px;height:14px;border-radius:4px;border:1.5px solid var(--edge);background:var(--surface);flex:0 0 auto}
+.msq.l1{background:var(--sunken);border-color:var(--muted)}
+.msq.l2{background:#F7C9A8;border-color:#E39A6A}
+.msq.l3{background:#BBA7F2;border-color:#8B6BE0}
+.msq.l4{background:#6A40D8;border-color:#5A32C2}
+:root[data-theme="dark"] .msq.l2{background:#7A4A2E;border-color:#B8754B}
+:root[data-theme="dark"] .msq.l3{background:#5B4396;border-color:#8B6BE0}
+:root[data-theme="dark"] .msq.l4{background:#B59CFF;border-color:#D2C2FF}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .msq.l2{background:#7A4A2E;border-color:#B8754B}:root:not([data-theme="light"]) .msq.l3{background:#5B4396;border-color:#8B6BE0}:root:not([data-theme="light"]) .msq.l4{background:#B59CFF;border-color:#D2C2FF}}
+.mcourse{display:flex;align-items:center;gap:12px;padding:14px;border-radius:18px;background:var(--surface);border:1px solid var(--card-line);box-shadow:var(--card-sh);margin-bottom:12px}
+.mcourse .mp{font:800 26px/1 var(--f-display);min-width:62px}
+.mcourse .mb{flex:1;min-width:0}
+.mcourse .mb small{display:block;font-size:12.5px;color:var(--muted);margin-bottom:6px}
+.mbar{display:flex;height:10px;border-radius:5px;overflow:hidden;background:var(--sunken)}
+.mbar i{display:block;height:100%}
+.mbar i.l2{background:#F0A877}.mbar i.l3{background:#9E83EA}.mbar i.l4{background:var(--brand)}
+.mgrid{display:grid;gap:14px}
+@media (min-width:760px){.mgrid{grid-template-columns:1fr 1fr}}
+.mdom h3{font-size:13px;color:var(--muted);font-weight:700;margin:10px 0 6px}
+.mlist{display:grid;grid-template-columns:1fr 1fr;gap:2px 6px}
+.mskill{display:flex;align-items:center;gap:9px;width:100%;min-height:40px;padding:8px;border-radius:12px;border:0;background:none;text-align:left;cursor:pointer;color:var(--ink)}
+.mskill:hover{background:var(--sunken)}
+.mskill .ms{flex:1;min-width:0;font-size:14px;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pill.m0{background:var(--sunken);color:var(--muted)}
+.pill.m1{background:var(--sunken);color:var(--ink)}
+.pill.m2{background:#FCE3D2;color:#8A3F12}
+.pill.m3{background:var(--brand-soft-2);color:var(--brand-2)}
+.pill.m4{background:var(--brand);color:var(--btn-ink)}
+:root[data-theme="dark"] .pill.m2{background:#4A2C1A;color:#F6C3A1}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .pill.m2{background:#4A2C1A;color:#F6C3A1}}
+
+/* hints and method steps (Khan hints, Kaplan Methods, Princeton Review strategies) */
+.hintbox{margin-top:12px;padding:12px 14px;border-radius:16px;background:var(--warn-soft);color:var(--ink);border:1px solid color-mix(in srgb,var(--warn) 25%,transparent)}
+.hintbox .hh{display:flex;align-items:center;gap:8px;font-size:12px;font-weight:750;letter-spacing:.06em;text-transform:uppercase;color:var(--warn)}
+.hintbox .hh svg{width:16px;height:16px;flex:0 0 auto}
+.hintbox ol{margin:8px 0 0;padding-left:1.25em;display:grid;gap:6px;font-size:15px;line-height:1.45}
+.hintbox .hn{margin-top:8px;display:flex;gap:8px;flex-wrap:wrap}
+.hintbox .poe{margin:8px 0 0;font-size:13.5px;color:var(--muted)}
+.hintbtn svg{width:16px;height:16px}
+
+/* why did I miss it? (OnePrep / Kaplan error log) */
+.why{margin-top:10px;display:grid;gap:8px}
+.why .wq{font-size:13px;font-weight:700;color:var(--muted)}
+.why .wc{display:flex;flex-wrap:wrap;gap:6px}
+.why .wc button{min-height:34px;padding:6px 12px;border-radius:17px;border:1.5px solid var(--rule);background:var(--surface);font-size:13.5px;font-weight:600;cursor:pointer;color:var(--ink)}
+.why .wc button[aria-pressed="true"]{border-color:var(--brand);background:var(--brand-soft);color:var(--brand)}
+.why .wtip{font-size:13.5px;color:var(--muted);margin:0}
+.wsum{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.wsum button{display:inline-flex;align-items:center;gap:6px;min-height:34px;padding:6px 12px;border-radius:17px;border:1.5px solid var(--rule);background:var(--surface);font-size:13.5px;font-weight:600;cursor:pointer;color:var(--ink)}
+.wsum button[aria-pressed="true"]{border-color:var(--brand);background:var(--brand-soft);color:var(--brand)}
+.wsum b{font-variant-numeric:tabular-nums}
+.winsight{padding:12px 14px;border-radius:16px;background:var(--brand-soft);font-size:14px;line-height:1.45;margin-bottom:10px}
+.rtag{display:inline-block;margin-left:6px;padding:1px 7px;border-radius:9px;background:var(--sunken);color:var(--muted);font:700 11px/1.5 var(--f-ui)}
+.duebar{display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:18px;background:var(--surface);border:1px solid var(--card-line);box-shadow:var(--card-sh);margin:12px 0}
+.duebar .dn{font:800 24px/1 var(--f-display);min-width:34px;text-align:center;color:var(--brand)}
+.duebar .dt2{flex:1;min-width:0}
+.duebar .dt2 b{display:block;font-size:15px}
+.duebar .dt2 small{display:block;font-size:12.5px;color:var(--muted)}
+
+/* pacing (Test Innovators / OnePrep timing analytics) */
+.vt.slow{color:var(--warn);font-weight:750}
+.pace{display:grid;gap:6px;margin:12px 0;padding:12px 14px;border-radius:16px;background:var(--surface);border:1px solid var(--card-line);box-shadow:var(--card-sh);font-size:14px}
+.pace b{font-variant-numeric:tabular-nums}
+.more2{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+
+/* practice tests (Bluebook, Test Innovators, Kaplan, Princeton Review) */
+.ptset{display:grid;gap:14px}
+.ptset fieldset{border:0;margin:0;padding:0}
+.ptset legend{font-size:13px;font-weight:700;color:var(--muted);margin-bottom:6px}
+.ptnote{font-size:13.5px;color:var(--muted);line-height:1.45;margin:0}
+.section .ptnote{margin-top:10px}
+.section h3.sm+.kstbl{margin-bottom:14px}
+.ptinfo{display:grid;gap:4px;padding:12px 14px;border-radius:16px;background:var(--sunken);font-size:14px}
+.pthist{display:grid;gap:8px;margin-top:8px}
+.pthist .hrow{display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:16px;background:var(--surface);border:1px solid var(--card-line);box-shadow:var(--card-sh);width:100%;text-align:left;cursor:pointer;color:var(--ink)}
+.pthist .hs{font:800 22px/1 var(--f-display);min-width:64px}
+.pthist .hm{flex:1;min-width:0;font-size:13px;color:var(--muted)}
+.pthist .hm b{display:block;font-size:14px;color:var(--ink)}
+.ptstage{display:grid;gap:14px;justify-items:center;text-align:center;padding:24px 8px}
+.ptstage .aggie{width:120px;height:130px}
+.ptstage h1{font:800 28px/1.1 var(--f-display)}
+.ptstage p{margin:0;color:var(--muted);max-width:30rem}
+.ptstage .btimer{font:800 40px/1 var(--f-display);font-variant-numeric:tabular-nums}
+.ptmodtag{display:inline-flex;padding:3px 10px;border-radius:12px;background:var(--sky-btn);font-size:12px;font-weight:750;letter-spacing:.04em}
+.score3{display:grid;gap:4px;justify-items:start;margin:10px 0 4px}
+.score3 .tot{font:800 56px/1 var(--f-display);letter-spacing:-.02em}
+.score3 .rng{font-size:14px;color:var(--muted)}
+.secrow{display:grid;grid-template-columns:1fr auto;gap:2px 12px;padding:14px;border-radius:18px;background:var(--surface);border:1px solid var(--card-line);box-shadow:var(--card-sh)}
+.secrow .sn2{font-weight:700}
+.secrow .ss{font:800 26px/1 var(--f-display);grid-row:span 2;align-self:center}
+.secrow small{color:var(--muted);font-size:12.5px}
+.secs2{display:grid;gap:10px;margin:14px 0}
+@media (min-width:640px){.secs2{grid-template-columns:1fr 1fr}}
+.kstbl{display:grid;gap:10px;margin-top:8px}
+.ksrow{display:grid;grid-template-columns:1fr auto;gap:4px 10px;align-items:center}
+.ksrow .kn{font-size:14px;font-weight:600}
+.ksrow .kv{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+.ksrow .kb{grid-column:1 / -1;height:8px;border-radius:4px;background:var(--sunken);overflow:hidden}
+.ksrow .kb i{display:block;height:100%;background:var(--brand);border-radius:4px}
+.ptwarn{padding:10px 12px;border-radius:14px;background:var(--warn-soft);color:var(--warn);font-size:13.5px;font-weight:600}
+.ptstage .more2{justify-content:center}
+.ptstage .spin{width:26px;height:26px;color:var(--brand)}
+.ptstage .ptwarn{max-width:30rem}
+.qrow.off{cursor:default;opacity:.62}
+.sr{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+button.qotd{width:100%;text-align:left;cursor:pointer;color:var(--ink);font:inherit}
+button.qotd:hover{box-shadow:var(--card-sh-lg)}
+.qotd>svg{width:18px;height:18px;color:var(--muted);flex:0 0 auto}
+.pstep>svg{width:18px;height:18px;color:var(--muted);flex:0 0 auto}
+.pstep.done>svg{opacity:.4}
+.today .resume{margin-bottom:2px}
+.pbanner{background:linear-gradient(120deg,#8A63FF 0%,#5A32C2 100%);box-shadow:0 8px 24px rgba(90,50,194,.25)}
+.pbanner .pb-go{color:#5A32C2}
 </style>
 <style>
 html{-webkit-text-size-adjust:100%}
@@ -1349,6 +1618,7 @@ function meBox(withPert, withScores) {
     + (withScores ? '<label>Reading and Writing<input name="rw" type="number" inputmode="numeric" min="200" max="800" step="10" placeholder="530"' + v(m.rw || p.rw) + '></label>'
       + '<label>Math<input name="math" type="number" inputmode="numeric" min="200" max="800" step="10" placeholder="500"' + v(m.math || p.math) + '></label>'
       + '<label>Goal total<input name="goal" type="number" inputmode="numeric" min="400" max="1600" step="10" placeholder="1190"' + v(m.goal || p.goal) + '></label>' : '')
+    + (withScores ? '<label>SAT date<input name="sat" type="date"' + v(m.sat) + '></label>' : '')
     + (withPert ? '<label>PERT date<input name="pert" type="date"' + v(m.pert || PERT_DAY) + '></label>' : '')
     + '<button class="btn small primary" data-act="me-save">Save</button></div>';
 }
@@ -1550,15 +1820,15 @@ function sprPreview(s) {
 /* ================= store ================= */
 const Store = {
   mode: 'local', status: 'starting', synced: false, col: null,
-  progress: { attempts: {}, flags: {}, days: {}, pert: { check: {} }, dz: { q: {}, w: {}, t: {} } }, vocab: { words: {} }, gen: {},
+  progress: { attempts: {}, flags: {}, days: {}, pert: { check: {} }, dz: { q: {}, w: {}, t: {} }, rev: {}, why: {}, tests: {}, plan: {} }, vocab: { words: {} }, gen: {},
   exists: { progress: false, vocab: false }, pend: { progress: {}, vocab: {} }, inflight: { progress: {}, vocab: {} }, busy: { progress: false, vocab: false },
   pendGen: {},
 };
-const emptyProg = () => ({ attempts: {}, flags: {}, days: {}, pert: { check: {} }, dz: { q: {}, w: {}, t: {} } });
-let QMAP = new Map();
+const emptyProg = () => ({ attempts: {}, flags: {}, days: {}, pert: { check: {} }, dz: { q: {}, w: {}, t: {} }, rev: {}, why: {}, tests: {}, plan: {} });
+let QMAP = new Map(), MCACHE = null;
 let lastLevel = null;
 function allQ() { return BUILT.concat(Object.values(Store.gen).map(g => g.q).filter(Boolean)); }
-function reindex() { QMAP = new Map(allQ().concat(cbQs()).map(q => [q.id, q])); }
+function reindex() { MCACHE = null; QMAP = new Map(allQ().concat(cbQs()).map(q => [q.id, q])); }
 function saveLocal() { lsSet({ progress: Store.progress, vocab: Store.vocab, gen: Store.gen }); }
 function loadLocal() {
   const l = lsGet(); if (!l) return;
@@ -1567,6 +1837,7 @@ function loadLocal() {
   if (l.gen) Store.gen = l.gen;
 }
 function queue(name, patch) {
+  MCACHE = null;
   deepMerge(name === 'progress' ? Store.progress : Store.vocab, clone(patch));
   deepMerge(Store.pend[name], clone(patch));
   saveLocal(); flush(name);
@@ -1609,6 +1880,11 @@ function progPatch(lp, rp) {
   if (lt.best && (!rt.best || lt.best < rt.best)) tp.best = lt.best;
   if (!isEmpty(tp)) dzp.t = tp;
   if (!isEmpty(dzp)) patch.dz = dzp;
+  for (const part of ['rev', 'why', 'tests', 'plan']) {
+    const L = lp[part] || {}, R = rp[part] || {}, o = {};
+    for (const id in L) { const a = L[id], b = R[id]; if (a && (!b || (a.t || 0) > (b.t || 0))) o[id] = a; }
+    if (!isEmpty(o)) patch[part] = o;
+  }
   return patch;
 }
 function onSnap(snap) {
@@ -1690,12 +1966,12 @@ function loadCode(text) {
   for (const id in (o.gen || {})) { const g = o.gen[id]; if (!Store.gen[id] && g && g.q && g.q.id) { Store.gen[id] = g; Store.pendGen[id] = g; gen++; writeGen(g); } }
   if (gen) { reindex(); saveLocal(); }
   const om = o.me || {}, cur = SET.me || {}, next = Object.assign({}, cur), took = {};
-  for (const k of ['rw', 'math', 'goal', 'pert', 'name']) if (om[k] && !cur[k]) { next[k] = String(om[k]).slice(0, 24); took[k] = true; }
+  for (const k of ['rw', 'math', 'goal', 'pert', 'name', 'sat']) if (om[k] && !cur[k]) { next[k] = String(om[k]).slice(0, 24); took[k] = true; }
   if (took.rw) next.rw = +om.rw; if (took.math) next.math = +om.math; if (took.goal) next.goal = +om.goal;
   const me = !isEmpty(took);
   if (me) { SET.me = next; saveSet(); refreshMe(); }
   return { answers: Object.keys(Store.progress.attempts).length - before, changed: !isEmpty(patch) || !isEmpty(vp) || gen > 0 || me, words: Object.keys(vp).length, gen,
-    scores: !!(took.rw || took.math || took.goal), date: !!took.pert };
+    scores: !!(took.rw || took.math || took.goal), date: !!(took.pert || took.sat) };
 }
 
 /* ================= questions: tests, sections ================= */
@@ -1777,11 +2053,13 @@ function xpTotal() {
 }
 const levelFloor = L => 30 * (L - 1) * L;
 function levelOf(xp) { let L = 1; while (levelFloor(L + 1) <= xp) L++; return L; }
-function record(q, ok, ans, secs) {
+function record(q, ok, ans, secs, hinted) {
   const prev = at(q.id), dk = dayKey(), days = Store.progress.days || {};
-  const rec = { r: ok ? 1 : 0, a: ans, n: (prev ? prev.n : 0) + 1, f: prev ? prev.f : (ok ? 1 : 0), t: Date.now(), s: Math.round(secs || 0) };
-  if (q.off) rec.k = q.k;
-  queue('progress', { attempts: { [q.id]: rec }, days: { [dk]: (days[dk] || 0) + 1 } });
+  const rec = { r: ok ? 1 : 0, a: ans, n: (prev ? prev.n : 0) + 1, f: prev ? prev.f : (ok ? 1 : 0), t: Date.now(), s: Math.round(secs || 0), h: hinted ? 1 : 0 };
+  if (q.off) { rec.k = q.k; rec.lv = q.lv; }
+  const patch = { attempts: { [q.id]: rec }, days: { [dk]: (days[dk] || 0) + 1 } }, rv = revNext(q.id, ok);
+  if (rv) patch.rev = { [q.id]: rv };
+  queue('progress', patch);
   if (q.off) { q.u = Date.now(); cbSaveLocal(); }
 }
 
@@ -1811,11 +2089,11 @@ function cbInit() {
 }
 /* keep every missed or marked question (up to 150) and the 40 most recent others */
 function cbSaveLocal() {
-  const must = q => isMissed(q.id) || isFlag(q.id), out = {};
+  const pins = ptPins(), must = q => isMissed(q.id) || isFlag(q.id) || pins.has(q.id), out = {};
   let keep = 0, rest = 0, size = 0;
   for (const q of cbQs().sort((a, b) => (must(b) - must(a)) || ((b.u || 0) - (a.u || 0)))) {
     const len = JSON.stringify(q).length;
-    if (size + len > 2400000 || (must(q) ? keep >= 150 : rest >= 40)) continue;
+    if (size + len > 2400000 || (must(q) ? keep >= 250 : rest >= 40)) continue;
     out[q.id] = q; size += len; if (must(q)) keep++; else rest++;
   }
   lsSet(out, CB_QS);
@@ -2221,6 +2499,844 @@ function stratHTML() {
     + '<div class="card jltip"><b>How to use these:</b> don’t binge. Watch one chapter, then practice that skill right away while it’s fresh. Each skill’s lesson in Kite also links the matching video.</div>'
     + group('RW', 'Reading and Writing') + group('M', 'Math') + group('all', 'Study smarter')
     + '<p class="foot">Kite Prep isn’t connected to James Lu. The summaries are ours. Watch his videos for the full methods.</p></div>';
+}
+
+/* ================= Aggie: the black cat at the heart of Kite Prep =================
+   She climbs a cat tree as you get SAT questions right. Everything playful about her is an easter egg: pet her,
+   fling her yarn, find the laser, type "meow", tap the logo a lot, or practice after 11 pm. */
+function aggieSVG(o) {
+  o = o || {};
+  const pose = o.pose || 'sit', hat = o.hat;
+  const ears = '<path class="fur" d="M38 50 41 14 64 37Z"/><path class="fur" d="M102 50 99 14 76 37Z"/>'
+    + '<path class="ear" d="M44 40 45.5 22.5 57 35Z"/><path class="ear" d="M96 40 94.5 22.5 83 35Z"/>';
+  const head = '<ellipse class="fur" cx="70" cy="60" rx="35" ry="29"/>';
+  const eyesOpen = '<g class="eyes"><g class="eye"><ellipse class="iris" cx="56" cy="58" rx="8" ry="8.6"/><g class="pupil"><ellipse cx="56" cy="58" rx="2.4" ry="6.6"/></g><circle class="shine" cx="58.6" cy="54.6" r="1.7"/></g>'
+    + '<g class="eye"><ellipse class="iris" cx="84" cy="58" rx="8" ry="8.6"/><g class="pupil"><ellipse cx="84" cy="58" rx="2.4" ry="6.6"/></g><circle class="shine" cx="86.6" cy="54.6" r="1.7"/></g></g>';
+  const eyesHappy = '<g class="eyes"><path class="lid" d="M48 60Q56 51 64 60"/><path class="lid" d="M76 60Q84 51 92 60"/></g>';
+  const eyesShut = '<g class="eyes"><path class="lid" d="M48 59Q56 64 64 59"/><path class="lid" d="M76 59Q84 64 92 59"/></g>';
+  const face = '<path class="nose" d="M66 68h8l-4 4.6Z"/><path class="mouth" d="M70 72.6q-3.4 4.6-7.6 2.4M70 72.6q3.4 4.6 7.6 2.4"/>'
+    + '<path class="wh" d="M52 70 27 65M52 74 28 76M88 70 113 65M88 74 112 76"/>';
+  const partyHat = hat ? '<g class="hat"><path d="M57 34 70 2 83 34Z" fill="#7C5CFF"/><path d="M61 25 79 25 81 30 59 30Z" fill="#FFC93C"/><path d="M65 14 75 14 77 19 63 19Z" fill="#FF6B8B"/><circle cx="70" cy="3" r="4" fill="#FFC93C"/></g>' : '';
+  let body;
+  if (pose === 'sleep') {
+    const ts = 'M118 134C128 152 70 156 34 146';
+    body = '<g class="tail"><path class="tailr" d="' + ts + '"/><path class="tailp" d="' + ts + '"/></g>'
+      + '<ellipse class="fur" cx="76" cy="124" rx="50" ry="26"/>'
+      + '<g class="head" transform="translate(-16 52) rotate(-8 70 60)">' + ears + head + eyesShut + face + partyHat + '</g>'
+      + '<g class="zzz"><text x="104" y="74">z</text><text x="114" y="60">z</text><text x="125" y="44">Z</text></g>';
+  } else {
+    const tl = 'M96 140C130 142 136 116 126 96 121 86 126 76 133 72';
+    body = '<g class="tail"><path class="tailr" d="' + tl + '"/><path class="tailp" d="' + tl + '"/></g>'
+      + '<path class="fur" d="M36 146C26 112 38 80 70 76 102 80 114 112 104 146Z"/>'
+      + '<path class="sheen" d="M46 128C42 108 48 92 62 86"/>'
+      + '<ellipse class="paw" cx="56" cy="145" rx="11" ry="6.5"/><ellipse class="paw" cx="84" cy="145" rx="11" ry="6.5"/>'
+      + '<g class="head">' + ears + head + (pose === 'happy' ? eyesHappy : eyesOpen) + face + partyHat + '</g>';
+  }
+  return '<svg class="aggie ' + pose + (o.cls ? ' ' + o.cls : '') + '" viewBox="0 0 140 152"' + (o.label ? ' role="img" aria-label="' + esc(o.label) + '"' : ' aria-hidden="true"') + '>' + body + '</svg>';
+}
+function aggieHead(cls) {
+  return '<svg class="aghead' + (cls ? ' ' + cls : '') + '" viewBox="26 10 88 82" aria-hidden="true"><path class="fur" d="M38 50 41 14 64 37Z"/><path class="fur" d="M102 50 99 14 76 37Z"/>'
+    + '<path class="ear" d="M44 40 45.5 22.5 57 35Z"/><path class="ear" d="M96 40 94.5 22.5 83 35Z"/><ellipse class="fur" cx="70" cy="60" rx="35" ry="29"/>'
+    + '<ellipse class="iris" cx="56" cy="58" rx="8" ry="8.6"/><ellipse class="slit" cx="56" cy="58" rx="2.4" ry="6.6"/><ellipse class="iris" cx="84" cy="58" rx="8" ry="8.6"/><ellipse class="slit" cx="84" cy="58" rx="2.4" ry="6.6"/>'
+    + '<path class="nose" d="M66 68h8l-4 4.6Z"/></svg>';
+}
+const IC_HEART = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 21s-7.5-4.6-9.6-9.1C.9 8.6 3 5 6.6 5c2.1 0 3.6 1.2 4.4 2.6C11.8 6.2 13.3 5 15.4 5 19 5 21.1 8.6 19.6 11.9 17.5 16.4 12 21 12 21z"/></svg>';
+const IC_PAW = '<svg viewBox="0 0 24 24" aria-hidden="true"><g fill="currentColor"><ellipse cx="12" cy="15.5" rx="5" ry="4.2"/><ellipse cx="6" cy="9.5" rx="2.1" ry="2.7"/><ellipse cx="10" cy="6" rx="2.1" ry="2.7"/><ellipse cx="14" cy="6" rx="2.1" ry="2.7"/><ellipse cx="18" cy="9.5" rx="2.1" ry="2.7"/></g></svg>';
+function catTreeSVG(lvl) {
+  let rope = ''; for (let i = 0; i < 18; i++) rope += '<path class="rope" d="M66 ' + (40 + i * 8) + 'l18-4"/>';
+  return '<svg viewBox="0 0 150 190" aria-hidden="true"><rect class="base" x="10" y="176" width="130" height="14" rx="7"/>'
+    + '<rect class="post" x="66" y="34" width="18" height="144" rx="4"/>' + rope
+    + '<rect class="plat2" x="0" y="132" width="66" height="12" rx="6"/><rect class="plat" x="0" y="128" width="66" height="10" rx="5"/>'
+    + '<rect class="plat2" x="84" y="86" width="66" height="12" rx="6"/><rect class="plat" x="84" y="82" width="66" height="10" rx="5"/>'
+    + '<rect class="plat2" x="4" y="38" width="84" height="12" rx="6"/><rect class="plat" x="4" y="34" width="84" height="10" rx="5"/>'
+    + (lvl < 3 ? '<g class="fish"><ellipse class="treat" cx="30" cy="28" rx="9" ry="5"/><path class="treat" d="M37 28l7-5.5v11Z"/><circle cx="26" cy="27" r="1.3" fill="#FFFFFF"/></g>' : '')
+    + '</svg>';
+}
+function yarnSVG() {
+  return '<svg viewBox="0 0 40 40" aria-hidden="true"><circle class="b" cx="20" cy="20" r="15"/><path class="l" d="M9 13c8 2 16 10 19 21M13 8c9 5 15 13 17 24M6 22c8-1 18 3 26 9M23 6c-2 8-9 17-16 22"/><path class="t" d="M33 26c4 3 6 7 4 10"/></svg>';
+}
+const nightTime = () => { const h = new Date().getHours(); return h >= 23 || h < 5; };
+const aggieLevel = p => p >= 0.7 ? 3 : p >= 0.45 ? 2 : p >= 0.2 ? 1 : 0;
+const AG_SPOTS = [[78, 14], [-4, 62], [80, 108], [8, 156]];
+const AG_SHELF = ['by the cat tree', 'on the first shelf', 'on the second shelf', 'on the top shelf'];
+const Egg = { taps: 0, tapT: 0, awake: false, logoTaps: 0, logoT: 0, meow: '', laser: null, yarn: null, raf: 0, look: null };
+function catHeroHTML() {
+  const k = kiteProgress(), lvl = aggieLevel(k.p), sp = AG_SPOTS[lvl], asleep = nightTime() && !Egg.awake;
+  const stars = [[12, 14], [30, 30], [48, 10], [66, 26], [20, 52], [58, 48], [84, 12], [40, 70]].map(s => '<i class="st" style="left:' + s[0] + '%;top:' + s[1] + '%"></i>').join('');
+  let head, sub;
+  const ptl = ptHeroLine();
+  if (PRO) {
+    head = lvl === 3 ? 'Aggie made the top shelf' : lvl === 0 ? (k.ok ? 'Aggie is warming up' : 'Aggie’s ready to climb') : 'Aggie is climbing';
+    sub = PRO.goal > PRO.total ? (ptl ? ptl + ' Goal: ' + PRO.goal + '. Every right answer helps her climb.' : (PRO.goal - PRO.total) + ' points to your goal of ' + PRO.goal + '. Every question you get right helps her climb.')
+      : 'You’re at your goal. Raise it in Settings to keep climbing.';
+  } else {
+    head = 'Meet Aggie';
+    sub = 'Add your last SAT scores below, and she’ll climb toward your goal as you practice.';
+  }
+  const label = 'Aggie the cat, ' + (asleep ? 'asleep ' : '') + AG_SHELF[lvl] + '. ' + k.ok + ' of ' + k.tot + ' SAT questions right.';
+  const Y = Egg.yarn, ys = Y && !Y.drag ? ' style="transform:translate(' + Math.round(Y.x - 26) + 'px,' + Math.round(Y.y - 224) + 'px) rotate(' + Math.round(Y.rot) + 'deg)"' : '';
+  return '<section class="cathero" id="cathero" data-lvl="' + lvl + '">'
+    + '<div class="win" data-act="egg-win" aria-hidden="true"><i class="sun"></i><i class="moon"></i><i class="cl"></i>' + stars + '</div><div class="sill" aria-hidden="true"></div>'
+    + '<div class="floor" aria-hidden="true"></div>'
+    + '<div class="tree">' + catTreeSVG(lvl) + '<button class="agw" data-act="aggie" style="left:' + sp[0] + 'px;bottom:' + sp[1] + 'px;pointer-events:auto" aria-label="' + esc(label) + '">'
+    + aggieSVG({ pose: asleep ? 'sleep' : 'sit', hat: SET.party }) + '</button></div>'
+    + '<button class="yarn" aria-label="Yarn ball"' + ys + '>' + yarnSVG() + '</button>'
+    + '<div class="copy"><span class="hi">' + esc(greeting()) + '</span><h1>' + head + '</h1><p>' + sub + '</p></div>'
+    + '</section>';
+}
+function eggHero() { return document.getElementById('cathero'); }
+function eggBubble(text, ms) {
+  const h = eggHero(), a = h && h.querySelector('.agw'); if (!h || !a) return;
+  const hr = h.getBoundingClientRect(), ar = a.getBoundingClientRect();
+  const b = document.createElement('span'); b.className = 'agbub'; b.textContent = text;
+  b.style.left = Math.max(8, Math.min(hr.width - 120, ar.left - hr.left + ar.width * 0.55)) + 'px';
+  b.style.top = Math.max(6, ar.top - hr.top - 30) + 'px';
+  h.appendChild(b); setTimeout(() => b.remove(), ms || 2300);
+}
+function eggHearts(n) {
+  const h = eggHero(), a = h && h.querySelector('.agw'); if (!h || !a || !motionOn()) return;
+  const hr = h.getBoundingClientRect(), ar = a.getBoundingClientRect();
+  for (let i = 0; i < n; i++) {
+    const s = document.createElement('span'); s.className = 'agheart'; s.innerHTML = IC_HEART;
+    s.style.left = (ar.left - hr.left + ar.width / 2 - 9 + (Math.random() * 30 - 15)) + 'px';
+    s.style.top = (ar.top - hr.top + 10) + 'px';
+    s.style.setProperty('--dx', Math.round(Math.random() * 40 - 20) + 'px');
+    s.style.animationDelay = (i * 0.12).toFixed(2) + 's';
+    h.appendChild(s); setTimeout(() => s.remove(), 1600 + i * 120);
+  }
+}
+function eggAnim(cls) { const a = document.querySelector('#cathero .agw'); if (!a || !motionOn()) return; a.classList.remove('purr', 'pounce', 'wiggle'); void a.offsetWidth; a.classList.add(cls); setTimeout(() => a.classList.remove(cls), 1000); }
+function eggPet() {
+  const a = document.querySelector('#cathero .agw'); if (!a) return;
+  if (a.querySelector('.aggie.sleep')) {
+    Egg.awake = true; a.innerHTML = aggieSVG({ pose: 'sit', hat: SET.party }); a.setAttribute('aria-label', 'Aggie the cat, awake now.');
+    eggBubble('*yawn*'); return;
+  }
+  const now = Date.now(); Egg.taps = now - Egg.tapT < 1800 ? Egg.taps + 1 : 1; Egg.tapT = now;
+  if (Egg.taps >= 5) {
+    Egg.taps = 0;
+    const said = ['mrrp!', 'prrrrrrr', '*slow blink*', 'more pets.', '…was that a treat?', 'meow.'];
+    eggHearts(5); eggAnim('wiggle'); eggBubble(said[Math.floor(Math.random() * said.length)]);
+    const svg = a.querySelector('svg'); a.innerHTML = aggieSVG({ pose: 'happy', hat: SET.party });
+    setTimeout(() => { if (a.isConnected) a.innerHTML = svg ? svg.outerHTML : aggieSVG({ hat: SET.party }); }, 1600);
+  } else { eggHearts(1); eggAnim('purr'); }
+}
+/* her pupils follow your pointer, the laser dot, or the rolling yarn */
+function eggLookAt(x, y) {
+  const svg = document.querySelector('#cathero .agw svg'); if (!svg || svg.classList.contains('sleep')) return;
+  const r = svg.getBoundingClientRect(); if (!r.width) return;
+  const dx = x - (r.left + r.width * 0.5), dy = y - (r.top + r.height * 0.38), d = Math.hypot(dx, dy) || 1, m = Math.min(2.6, d / 36);
+  svg.style.setProperty('--px', (dx / d * m).toFixed(2) + 'px'); svg.style.setProperty('--py', (dy / d * m * 0.8).toFixed(2) + 'px');
+}
+/* on a phone the laser jumps to wherever you tap */
+document.addEventListener('pointerdown', e => {
+  const L = Egg.laser; if (!L || S.view !== 'home' || (e.target.closest && e.target.closest('#cathero .yarn'))) return;
+  L.el.style.transform = 'translate(' + e.clientX + 'px,' + e.clientY + 'px)'; L.x = e.clientX; L.y = e.clientY; L.moved = Date.now();
+}, true);
+document.addEventListener('pointermove', e => {
+  if (S.view !== 'home') return;
+  if (Egg.laser) { Egg.laser.el.style.transform = 'translate(' + e.clientX + 'px,' + e.clientY + 'px)'; Egg.laser.x = e.clientX; Egg.laser.y = e.clientY; Egg.laser.moved = Date.now(); }
+  if (Egg.yarn && Egg.yarn.drag) return;
+  if (Egg.look) return; Egg.look = requestAnimationFrame(() => { Egg.look = null; eggLookAt(e.clientX, e.clientY); });
+}, { passive: true });
+/* the yarn ball: drag it and let go */
+app.addEventListener('pointerdown', e => {
+  const y = e.target.closest && e.target.closest('#cathero .yarn'); if (!y) return;
+  e.preventDefault();
+  const h = eggHero(), hr = h.getBoundingClientRect(), yr = y.getBoundingClientRect();
+  cancelAnimationFrame(Egg.raf);
+  Egg.yarn = { el: y, h, x: yr.left - hr.left, y: yr.top - hr.top, vx: 0, vy: 0, rot: Egg.yarn ? Egg.yarn.rot : 0, drag: true, px: e.clientX, py: e.clientY, pt: performance.now(), ox: e.clientX - yr.left, oy: e.clientY - yr.top, moved: 0 };
+  try { y.setPointerCapture(e.pointerId); } catch (err) { /* older browsers */ }
+  y.classList.add('drag');
+});
+app.addEventListener('pointermove', e => {
+  const Y = Egg.yarn; if (!Y || !Y.drag) return;
+  const hr = Y.h.getBoundingClientRect(), now = performance.now(), dt = Math.max(8, now - Y.pt) / 1000;
+  const nx = e.clientX - hr.left - Y.ox, ny = e.clientY - hr.top - Y.oy;
+  Y.vx = 0.6 * Y.vx + 0.4 * (nx - Y.x) / dt; Y.vy = 0.6 * Y.vy + 0.4 * (ny - Y.y) / dt;
+  Y.moved += Math.abs(nx - Y.x) + Math.abs(ny - Y.y);
+  Y.rot += (nx - Y.x) * 3; Y.x = nx; Y.y = ny; Y.pt = now;
+  eggYarnPaint(); eggLookAt(e.clientX, e.clientY);
+});
+function eggYarnUp() {
+  const Y = Egg.yarn; if (!Y || !Y.drag) return;
+  Y.drag = false; Y.el.classList.remove('drag');
+  if (Y.moved < 6) { Y.vy = -260; Y.vx = (Math.random() - 0.5) * 160; }
+  if (!motionOn()) { Y.vx = Y.vy = 0; eggYarnSettle(); return; }
+  let last = performance.now(), fast = Math.hypot(Y.vx, Y.vy) > 900;
+  const stepFn = now => {
+    if (!Y.el.isConnected) { const ne = document.querySelector('#cathero .yarn'); if (!ne) return; Y.el = ne; Y.h = eggHero(); }
+    const dt = Math.min(0.033, (now - last) / 1000); last = now;
+    const W = Y.h.clientWidth, floorY = Y.h.clientHeight - 94, size = 34;
+    Y.vy += 1800 * dt; Y.x += Y.vx * dt; Y.y += Y.vy * dt; Y.rot += Y.vx * dt * 3.4;
+    if (Y.y > floorY) { Y.y = floorY; Y.vy = -Y.vy * 0.45; if (Math.abs(Y.vy) < 60) Y.vy = 0; Y.vx *= 0.9; }
+    if (Y.y < 0) { Y.y = 0; Y.vy = -Y.vy * 0.5; }
+    if (Y.x < 0) { Y.x = 0; Y.vx = -Y.vx * 0.6; }
+    if (Y.x > W - size) { Y.x = W - size; Y.vx = -Y.vx * 0.6; }
+    if (Y.y >= floorY && Y.vy === 0) Y.vx *= 0.985;
+    eggYarnPaint();
+    const hr = Y.h.getBoundingClientRect(); eggLookAt(hr.left + Y.x + 17, hr.top + Y.y + 17);
+    if (Math.abs(Y.vx) > 6 || Y.vy !== 0 || Y.y < floorY) Egg.raf = requestAnimationFrame(stepFn);
+    else { Y.vx = 0; eggYarnSettle(fast); }
+  };
+  Egg.raf = requestAnimationFrame(stepFn);
+}
+app.addEventListener('pointerup', eggYarnUp);
+app.addEventListener('pointercancel', eggYarnUp);
+function eggYarnPaint() { const Y = Egg.yarn; if (Y && Y.el.isConnected) Y.el.style.transform = 'translate(' + (Y.x - 26) + 'px,' + (Y.y - 224) + 'px) rotate(' + Math.round(Y.rot) + 'deg)'; }
+function eggYarnSettle(fast) {
+  const Y = Egg.yarn; if (!Y || !Y.el.isConnected) return;
+  const a = Y.h.querySelector('.agw'); if (!a || a.querySelector('.aggie.sleep')) return;
+  const ar = a.getBoundingClientRect(), hr = Y.h.getBoundingClientRect(), cx = ar.left - hr.left + ar.width / 2;
+  if (Math.abs(Y.x + 17 - cx) < 70 && Y.h.dataset.lvl === '0') { eggAnim('pounce'); eggBubble('got it!'); }
+  else if (fast) eggAnim('wiggle');
+}
+/* the laser: press L on Home, or tap the window three times */
+function eggLaser(on) {
+  if (Egg.laser) { Egg.laser.el.remove(); clearInterval(Egg.laser.iv); clearTimeout(Egg.laser.to); Egg.laser = null; }
+  if (!on || S.view !== 'home' || !eggHero()) return;
+  const el = document.createElement('div'); el.className = 'laser'; document.body.appendChild(el);
+  const r = eggHero().getBoundingClientRect(), x = r.left + r.width * 0.3, y = r.top + r.height * 0.6;
+  el.style.transform = 'translate(' + x + 'px,' + y + 'px)';
+  Egg.laser = { el, x, y, moved: Date.now(), near: 0 };
+  Egg.laser.to = setTimeout(() => eggLaser(false), 20000);
+  Egg.laser.iv = setInterval(() => {
+    const L = Egg.laser; if (!L) return;
+    if (S.view !== 'home' || !eggHero()) { eggLaser(false); return; }
+    eggLookAt(L.x, L.y);
+    const a = document.querySelector('#cathero .agw'); if (!a) return;
+    const ar = a.getBoundingClientRect(), d = Math.hypot(L.x - (ar.left + ar.width / 2), L.y - (ar.top + ar.height * 0.7));
+    if (d < 60 && Date.now() - L.moved > 600) { L.near++; if (L.near === 2) { eggAnim('pounce'); eggBubble('caught it!'); setTimeout(() => eggLaser(false), 700); } }
+    else L.near = 0;
+  }, 250);
+}
+/* "meow" → paw prints walk across the bottom of the screen */
+function eggPaws() {
+  if (!motionOn()) { toast('meow.'); return; }
+  const box = document.createElement('div'); box.className = 'paws'; box.setAttribute('aria-hidden', 'true');
+  const W = window.innerWidth, n = Math.max(6, Math.round(W / 70));
+  for (let i = 0; i < n; i++) {
+    const p = document.createElement('i'); p.innerHTML = IC_PAW;
+    p.style.left = Math.round(12 + i * (W - 40) / n) + 'px'; p.style.bottom = (i % 2 ? 14 : 0) + 'px';
+    p.style.transform = 'rotate(90deg)'; p.style.animationDelay = (i * 0.22).toFixed(2) + 's';
+    box.appendChild(p);
+  }
+  document.body.appendChild(box); setTimeout(() => box.remove(), 2800 + n * 220);
+}
+document.addEventListener('keydown', e => {
+  const tag = (e.target && e.target.tagName) || '';
+  if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || e.metaKey || e.ctrlKey || e.altKey) return;
+  if (e.key && e.key.length === 1) {
+    Egg.meow = (Egg.meow + e.key.toLowerCase()).slice(-4);
+    if (Egg.meow === 'meow') { Egg.meow = ''; eggPaws(); }
+    if (e.key.toLowerCase() === 'l' && S.view === 'home' && !S.modal) eggLaser(!Egg.laser);
+  }
+});
+function eggWindowTap() {
+  const now = Date.now(); Egg.winT = Egg.winT || [];
+  Egg.winT = Egg.winT.filter(t => now - t < 900); Egg.winT.push(now);
+  if (Egg.winT.length >= 3) { Egg.winT = []; eggLaser(!Egg.laser); }
+}
+function eggLogoTap() {
+  const now = Date.now(); Egg.logoTaps = now - Egg.logoT < 900 ? Egg.logoTaps + 1 : 1; Egg.logoT = now;
+  if (Egg.logoTaps === 3) eggPaws();
+  if (Egg.logoTaps === 7) { Egg.logoTaps = 0; SET.party = !SET.party; saveSet(); render(); toast(SET.party ? 'Party hat on. Aggie is thrilled.' : 'Party hat off. Aggie is relieved.'); }
+}
+/* five right in a row: she knocks a mug off the top bar, because of course she does */
+function eggMug() {
+  const bar = document.querySelector('.pbar'); if (!bar || !motionOn()) return;
+  const m = document.createElement('div'); m.className = 'mugknock'; m.setAttribute('aria-hidden', 'true');
+  m.innerHTML = '<span class="pawk"><svg viewBox="0 0 26 40"><path d="M5 0h16v26a8 8 0 0 1-16 0Z" fill="var(--fur)" stroke="var(--rim)" stroke-width="1.5"/><ellipse cx="13" cy="33" rx="6" ry="4" fill="var(--ear)" opacity=".85"/></svg></span>'
+    + '<span class="mug"><svg viewBox="0 0 24 24"><path d="M3 6h14v9a6 6 0 0 1-6 6H9a6 6 0 0 1-6-6Z" fill="var(--mug)" stroke="var(--mug-2)" stroke-width="1.6"/><path d="M17 9h2a3 3 0 0 1 0 6h-2" fill="none" stroke="var(--mug-2)" stroke-width="1.6"/><path d="M7 3.5c0 1 1 1 1 2M11 3c0 1 1 1 1 2" stroke="var(--mug-2)" stroke-width="1.2" fill="none" stroke-linecap="round"/></svg></span>';
+  bar.appendChild(m); setTimeout(() => m.remove(), 2400);
+}
+/* ================= Learning tools =================
+   Mastery levels (like Khan Academy), today's plan (Kaplan / Test Innovators study plans), spaced review and a
+   "why I missed it" log (OnePrep / Kaplan error logs), hints with method steps (Kaplan Methods, Princeton Review's
+   Process of Elimination), question of the day (College Board's daily practice), and adaptive SAT practice tests
+   built like Bluebook (two modules a section; Module 1 decides whether Module 2 is easier or harder). */
+const TARGET = { RW: 71, M: 95 };
+const ML = ['Not started', 'Attempted', 'Familiar', 'Proficient', 'Mastered'];
+const ML_PTS = [0, 0, 50, 80, 100];
+const IC_BULB = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2v.1h5v-.1c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z"/></svg>';
+const startOfToday = () => { const d = new Date(); d.setHours(0, 0, 0, 0); return d.getTime(); };
+const addDays = n => { const d = new Date(); d.setDate(d.getDate() + n); return dayKey(d); };
+const dateLabel = (ds, o) => { const p = String(ds).split('-').map(Number); return new Date(p[0], p[1] - 1, p[2]).toLocaleDateString('en-US', o || { weekday: 'short', month: 'short', day: 'numeric' }); };
+
+/* ---------- mastery levels: Not started → Attempted → Familiar → Proficient → Mastered */
+function mLevels() {
+  if (MCACHE) return MCACHE;
+  const by = {}, A = Store.progress.attempts || {};
+  for (const id in A) {
+    const a = A[id]; if (!a) continue;
+    const q = QMAP.get(id), k = (q && q.k) || a.k;
+    if (!k || !SK[k] || skillTest(k) !== 'SAT') continue;
+    (by[k] = by[k] || []).push({ v: a.r ? (a.h ? 0.5 : 1) : 0, ok: !!a.r && !a.h, t: a.t || 0, lv: (q && q.lv) || a.lv || 'M' });
+  }
+  const out = {};
+  for (const k of testSkills('SAT')) {
+    const L = (by[k] || []).sort((x, y) => y.t - x.t), n = L.length;
+    const acc = m => { const s = L.slice(0, m); return s.reduce((t, x) => t + x.v, 0) / s.length; };
+    const rightAt = lvs => L.some(x => x.ok && lvs.indexOf(x.lv) >= 0);
+    let lv = n ? 1 : 0;
+    if (n >= 3 && acc(5) >= 0.6) lv = 2;
+    if (lv === 2 && n >= 5 && acc(6) >= 0.75 && rightAt(['M', 'H'])) lv = 3;
+    if (lv === 3 && n >= 8 && acc(8) >= 0.85 && rightAt(['H'])) lv = 4;
+    out[k] = lv;
+  }
+  return (MCACHE = out);
+}
+const mLevel = k => mLevels()[k] || 0;
+function courseMastery() { const ks = testSkills('SAT'), L = mLevels(); return Math.round(ks.reduce((t, k) => t + ML_PTS[L[k] || 0], 0) / ks.length); }
+function mUpToast(k, before) {
+  const now = mLevel(k);
+  if (now > before && now >= 2) toast(SK[k].short + ' is now ' + ML[now] + (now === 4 ? '. Aggie approves.' : '.'), null, null, true);
+}
+function masteryHTML() {
+  const L = mLevels(), ks = testSkills('SAT'), cnt = [0, 0, 0, 0, 0];
+  for (const k of ks) cnt[L[k] || 0]++;
+  const bar = [4, 3, 2].map(l => cnt[l] ? '<i class="l' + l + '" style="width:' + (cnt[l] / ks.length * 100).toFixed(1) + '%"></i>' : '').join('');
+  const dom = sec => Object.keys(DOM).filter(dm => DOM[dm].sec === sec && DOM[dm].test === 'SAT').map(dm => '<div class="mdom"><h3>' + esc(DOM[dm].name) + '</h3>'
+    + '<div class="mlist">' + ks.filter(k => SK[k].dom === dm).map(k => '<button class="mskill" data-act="mskill" data-k="' + k + '" title="' + esc(SK[k].name) + ' · ' + ML[L[k] || 0] + '" aria-label="' + esc(SK[k].name) + ': ' + ML[L[k] || 0] + '"><span class="msq l' + (L[k] || 0) + '" aria-hidden="true"></span><span class="ms">' + esc(SK[k].short) + '</span></button>').join('') + '</div></div>').join('');
+  return '<section class="section"><h2>SAT mastery</h2><p class="lede">Each skill levels up as you get its questions right: Attempted, Familiar, Proficient, then Mastered. Harder questions count for more, and a right answer after a hint counts as half. Tap a skill to practice it.</p>'
+    + '<div class="mcourse"><span class="mp">' + courseMastery() + '%</span><div class="mb"><small>Course mastery · ' + cnt[4] + ' mastered · ' + cnt[3] + ' proficient · ' + cnt[2] + ' familiar</small><div class="mbar" role="img" aria-label="' + cnt[4] + ' mastered, ' + cnt[3] + ' proficient, ' + cnt[2] + ' familiar, out of ' + ks.length + ' skills">' + bar + '</div></div></div>'
+    + '<div class="mlegend" aria-hidden="true">' + [0, 1, 2, 3, 4].map(l => '<span><i class="msq l' + l + '"></i>' + ML[l] + '</span>').join('') + '</div>'
+    + '<div class="mgrid"><div><h3 class="sm">Reading and Writing</h3>' + dom('RW') + '</div><div><h3 class="sm">Math</h3>' + dom('M') + '</div></div></section>';
+}
+/* practice a skill: Kite's questions you haven't gotten right yet, then official ones */
+function practiceSkill(k) {
+  const left = allQ().filter(q => q.k === k && !isRight(q.id));
+  if (left.length || skillTest(k) !== 'SAT') { startPractice(skillSet(k), SK[k].name); return; }
+  CB.f.sec = DOM[SK[k].dom].sec; CB.f.skill = k; CB.f.st = 'new'; cbSaveF();
+  S.view = 'cb'; S.mainAnim = true; cbIndex(); render(); window.scrollTo(0, 0);
+  toast(allQ().some(q => q.k === k) ? 'You’ve gotten all of Kite’s ' + SK[k].short + ' questions right. Here are official ones.' : 'Official questions for ' + SK[k].short + ' from College Board.');
+}
+
+/* ---------- spaced review: a miss comes back tomorrow, then 3 and 7 days after each right answer, then it's done */
+function revNext(id, ok) {
+  const R = (Store.progress.rev || {})[id], t = Date.now();
+  if (!ok) return { d: addDays(1), i: 1, c: 0, x: 0, t };
+  if (!R || R.x) return null;
+  const c = (R.c || 0) + 1;
+  if (c >= 3) return { d: R.d, i: R.i || 7, c, x: 1, t };
+  const i = c === 1 ? 3 : 7;
+  return { d: addDays(i), i, c, x: 0, t };
+}
+function dueIds() {
+  const R = Store.progress.rev || {}, today = dayKey(), out = [];
+  for (const id in R) { const r = R[id]; if (r && !r.x && r.d && r.d <= today && QMAP.has(id)) out.push(id); }
+  out.sort((a, b) => (R[a].d < R[b].d ? -1 : R[a].d > R[b].d ? 1 : 0));
+  for (const id of missedIds()) if (!R[id] && out.indexOf(id) < 0) out.push(id); /* misses from before spaced review existed */
+  return out;
+}
+
+/* ---------- why did I miss it? */
+const WHY = [['careless', 'Careless slip'], ['concept', 'Didn’t know how'], ['misread', 'Misread it'], ['time', 'Ran out of time'], ['guess', 'Guessed']];
+const WHY_NAME = {}; WHY.forEach(w => { WHY_NAME[w[0]] = w[1]; });
+const WHY_TIP = {
+  careless: 'Before you lock in, reread what the question asks for and redo the last step. Signs, units and “NOT” are where slips hide.',
+  concept: 'Watch the lesson for this skill, then do 3 more like it while the method is fresh.',
+  misread: 'Put your finger on what the question asks (the exact quantity, the unit, the claim) before you start solving.',
+  time: 'The real pace is about 71 seconds for Reading and Writing and 95 for Math. If one runs long, mark it, guess, and come back.',
+  guess: 'Cross out what you can rule out first, then guess from what’s left. Even one crossed-out choice raises your odds.',
+};
+const whyOf = id => { const w = (Store.progress.why || {})[id]; return w && w.w ? w.w : ''; };
+function whyHTML(q) {
+  const cur = whyOf(q.id);
+  return '<div class="why"><span class="wq" id="wq-' + esc(q.id) + '">Why did you miss it?</span><div class="wc" role="group" aria-labelledby="wq-' + esc(q.id) + '">'
+    + WHY.map(w => '<button data-act="why" data-v="' + w[0] + '" aria-pressed="' + (cur === w[0]) + '">' + w[1] + '</button>').join('') + '</div>'
+    + (cur ? '<p class="wtip">' + WHY_TIP[cur] + '</p>' : '') + '</div>';
+}
+const whyTag = id => { const w = whyOf(id); return w ? ' <span class="rtag">' + WHY_NAME[w] + '</span>' : ''; };
+
+/* ---------- hints: a 3-step method for every SAT skill, written for Kite Prep */
+const METHODS = {
+  wic: ['Cover the choices and reread the sentence around the blank.', 'Predict a simple word of your own from the clues. Contrast words like “however” or “although” flip the meaning.', 'Pick the choice closest to your prediction, then read it back in to check the tone fits.'],
+  tsp: ['Ask what the author is doing: describing, arguing, comparing, or explaining a problem and a fix.', 'Say the job of the text (or the underlined part) in a few words of your own.', 'Cross out choices that are too strong or describe something the text never does.'],
+  ctc: ['Sum up Text 1’s main claim in one short line, then Text 2’s.', 'Ask how the Text 2 author would react to Text 1: agree, disagree, or agree with a condition.', 'Choose the answer both texts support, not just one of them.'],
+  cid: ['Say the main point in your own words before you look at the choices.', 'For a detail question, find the exact line that answers it.', 'Cross out choices that are true but too narrow, too broad, or never stated.'],
+  coe: ['Restate the claim you need to support, weaken, or illustrate.', 'For a table or graph, read the title, labels and units first, then find the exact numbers the claim is about.', 'Pick the choice that matches both the claim and the data. Every part of it has to be true.'],
+  inf: ['List what the text has already established before the blank.', 'Predict the most logical ending that follows directly from that. No outside facts.', 'Cross out choices that go further than the text can back up.'],
+  bnd: ['Check each side of the blank: is each a complete sentence with its own subject and verb?', 'Two complete sentences need a period, a semicolon, or a comma plus and, but, or, so. A colon needs a complete sentence before it.', 'Never put punctuation between a subject and its verb, or a verb and its object.'],
+  fss: ['Find what the blank connects to: its subject, or the noun it refers to.', 'Match singular or plural and the tense of the rest of the sentence. Skip over “of the…” phrases to find the real subject.', 'After an opening phrase and a comma, the next noun has to be the one doing that action.'],
+  tr: ['Cover the choices and read the sentence before the blank and the sentence with it.', 'Name the relationship: same direction (also), contrast (however), cause and effect (therefore), example (for instance), or time order.', 'Pick the transition that fits. If two choices mean the same thing, neither is the answer.'],
+  rs: ['Read the goal first: the part after “The student wants to…”.', 'Skip the notes at first. Check each choice against the goal only.', 'The right answer does exactly what the goal says, using facts that match the notes.'],
+  l1: ['Clear fractions by multiplying both sides by a common denominator.', 'Move the x terms to one side and the numbers to the other, then divide.', 'Check by plugging your answer back in, or graph both sides in Desmos and read where they meet.'],
+  lf: ['Think y = mx + b: m is the rate of change, b is the starting value.', 'Find slope from two points: (y₂ − y₁) ÷ (x₂ − x₁).', 'Match words to parts: “per” or “each” is the slope, “initial” or “fixed” is the y-intercept.'],
+  l2: ['Write down what each variable stands for.', 'Substitute the values you’re given and solve for the one that’s left.', 'In Desmos, graph the equation and check that the point sits on the line.'],
+  sys: ['Type both equations into Desmos and tap where the lines cross.', 'By hand, line up the variables and add or subtract to wipe one out.', 'No solution means parallel lines (same slope, different intercept). Infinitely many means the same line.'],
+  ineq: ['Solve it like an equation, but flip the sign if you multiply or divide by a negative.', 'In word problems, “at least” means ≥ and “at most” means ≤.', 'Test a point from an answer choice in the original inequality to check.'],
+  eqx: ['Expand or factor so both expressions look alike.', 'Match the coefficients of like terms.', 'Shortcut: plug in a number like x = 2 to the original and each choice. The one that matches is equivalent.'],
+  nlf: ['Know the shapes: a parabola for quadratics, a curve that grows or decays for exponentials.', 'In a(x − h)² + k the vertex is (h, k). In a·bˣ, a is the starting value and b is the growth factor.', 'Graph it in Desmos and read the vertex, intercepts, or the value you need.'],
+  nle: ['Rearrange so one side is 0.', 'Factor, use the quadratic formula, or graph it in Desmos and read where it crosses the x-axis.', 'For “how many solutions,” use b² − 4ac: positive means 2, zero means 1, negative means none.'],
+  rat: ['Write the ratio as a fraction with labels on top and bottom.', 'Set up a proportion and cross-multiply.', 'For unit changes, multiply by conversion fractions so the units you don’t want cancel.'],
+  pct: ['Percent change = (new − old) ÷ old.', 'A p% increase means multiply by (1 + p/100). A decrease means (1 − p/100).', 'For “percent of what,” write part = percent × whole and solve.'],
+  d1: ['Mean = total ÷ count. Median = the middle value once they’re in order.', 'An outlier pulls the mean a lot and the median barely at all.', 'More spread out data means a bigger range and standard deviation.'],
+  d2: ['Read the axes and units first.', 'The slope of the line of best fit is the predicted change in y for each 1 unit of x.', 'Make predictions from the line or its equation, not from one dot.'],
+  prob: ['Probability = what you want ÷ the total.', 'For “given that,” shrink the total to just that row or column of the table.', 'Double-check which group the question is about before you divide.'],
+  moe: ['Estimate ± margin of error gives the range of believable values for the whole population.', 'A bigger random sample makes the margin of error smaller.', 'Results only apply to the population the sample was randomly chosen from.'],
+  stud: ['Random assignment to groups lets you claim cause and effect.', 'Random sampling lets you generalize to the population.', 'Without random assignment, a study only shows a link, not a cause.'],
+  area: ['Open Formulas and write the formula you need.', 'Fill in what you know, keep the units, and solve for the missing piece.', 'If lengths scale by k, area scales by k² and volume by k³.'],
+  lat: ['Mark every angle you know. Angles on a straight line add to 180°, and so do a triangle’s angles.', 'Parallel lines cut by another line make matching equal angles.', 'Similar triangles have equal angles and proportional sides.'],
+  trig: ['SOH CAH TOA: sin = opposite ÷ hypotenuse, cos = adjacent ÷ hypotenuse, tan = opposite ÷ adjacent.', 'Use the Pythagorean theorem or the special right triangles (30-60-90, 45-45-90) from Formulas.', 'Remember sin(x°) = cos(90° − x°).'],
+  circ: ['(x − h)² + (y − k)² = r² has center (h, k) and radius r.', 'If the equation is expanded, complete the square, or graph it in Desmos and read the center.', 'An arc or sector is the same fraction of the circle as its angle is of 360°.'],
+};
+const POE = {
+  RW: 'Wrong choices usually go too far, use the text’s words out of context, or are true but don’t answer the question. Cross them out with the letter buttons.',
+  M: 'Stuck? Plug the choices in, starting with a middle value, and cross out the ones that don’t work.',
+};
+function hintHTML(q, it) {
+  const M = METHODS[q.k]; if (!M) return '';
+  if (!it.hint) return '<div class="more2"><button class="btn small ghost hintbtn" data-act="hint">' + IC_BULB + 'Hint</button></div>';
+  return '<div class="hintbox" role="note"><div class="hh">' + IC_BULB + 'Method · ' + esc(SK[q.k].short) + '</div><ol>' + M.map(x => '<li>' + esc(x) + '</li>').join('') + '</ol>'
+    + (q.t === 'mc' ? '<p class="poe"><b>Process of elimination:</b> ' + esc(POE[secOf(q)] || POE.RW) + '</p>' : '')
+    + '<p class="poe">A right answer after a hint counts as half toward mastery.</p>'
+    + '<div class="hn"><button class="btn small" data-act="lesson" data-k="' + q.k + '">' + IC.lesson + 'Watch the lesson</button></div></div>';
+}
+
+/* ---------- question of the day: the same one all day */
+function qotdId() {
+  const since = startOfToday(), sat = BUILT.filter(q => testOf(q) === 'SAT');
+  let pool = sat.filter(q => { const a = at(q.id); return !a || (a.t || 0) >= since; }).map(q => q.id).sort();
+  if (!pool.length) pool = sat.map(q => q.id).sort();
+  if (!pool.length) return null;
+  let h = 7; for (const c of dayKey()) h = (h * 31 + c.charCodeAt(0)) >>> 0;
+  return pool[h % pool.length];
+}
+function qotdDone() { const id = qotdId(), a = id && at(id); return !!(a && (a.t || 0) >= startOfToday()); }
+function qotdHTML() {
+  const id = qotdId(), q = id && QMAP.get(id); if (!q) return '';
+  const a = at(id), done = a && (a.t || 0) >= startOfToday(), d = new Date();
+  return '<button class="qotd" data-act="qotd"><span class="qd" aria-hidden="true"><span>' + d.toLocaleDateString('en-US', { month: 'short' }).toUpperCase() + '</span><b>' + d.getDate() + '</b></span>'
+    + '<span class="qt"><b>Question of the day</b><small>' + esc(SK[q.k].short) + ' · ' + LV[q.lv] + ' · ' + secName(secOf(q)) + '</small></span>'
+    + (done ? '<span class="qr ' + (a.r ? 'ok">Got it' : 'no">Missed') + '</span>' : IC.chev) + '</button>';
+}
+
+/* ---------- today's plan */
+function satDays() { return SET.me && SET.me.sat ? daysUntil(SET.me.sat) : -999; }
+function planInfo() {
+  const dk = dayKey(), P = (Store.progress.plan || {})[dk] || {}, today = (Store.progress.days || {})[dk] || 0;
+  const k = P.k && SK[P.k] ? P.k : focusList(1, 'SAT')[0], due = dueIds(), sd = satDays();
+  const steps = [];
+  if (k) steps.push({ act: 'plan-learn', k, b: 'Watch the ' + SK[k].short + ' lesson', s: 'Learn · about 2 minutes', done: !!P.learn });
+  steps.push({ act: 'plan-prac', b: 'Practice 10 weak-spot questions', s: 'Practice · ' + focusList(3, 'SAT').map(x => SK[x].short).join(', '), done: !!P.prac || today >= 10 });
+  if (due.length || P.rev) steps.push({ act: 'rev-due', b: P.rev && !due.length ? 'Review your due mistakes' : 'Review ' + Math.min(10, due.length) + ' mistake' + (Math.min(10, due.length) === 1 ? '' : 's') + ' due today', s: 'Review · they come back until they stick', done: !!P.rev });
+  else { const q = QMAP.get(qotdId()); if (q) steps.push({ act: 'qotd', b: 'Question of the day', s: 'Daily · ' + SK[q.k].short + ' · ' + LV[q.lv], done: qotdDone(), qotd: true }); }
+  if (sd >= 0 && sd <= 21) steps.push({ act: 'pt-quick', b: 'Take a mini practice test', s: 'Test · about 75 minutes · scored like the real SAT', done: !!P.test });
+  return { steps, k };
+}
+function planDone(id) {
+  const dk = dayKey(), P = (Store.progress.plan || {})[dk] || {};
+  if (P[id]) return;
+  queue('progress', { plan: { [dk]: { [id]: 1, t: Date.now() } } });
+  const st = planInfo().steps;
+  toast(st.every(x => x.done) ? 'Today’s plan is done. Aggie is proud of you.' : 'Plan step done. ' + st.filter(x => x.done).length + ' of ' + st.length + '.', null, null, st.every(x => x.done));
+}
+function satLine() {
+  const sd = satDays();
+  if (sd >= 0) return '<span>SAT <b>' + (sd === 0 ? 'today' : sd === 1 ? 'tomorrow' : 'in ' + sd + ' days') + '</b></span>';
+  return '<button data-act="settings" data-v="me">Add your SAT date</button>';
+}
+function todayHTML() {
+  const today = (Store.progress.days || {})[dayKey()] || 0, goal = SET.goal || 15, rp = Math.min(1, today / goal);
+  const C = 2 * Math.PI * 28, off = (C * (1 - rp)).toFixed(1), sk = streak();
+  const steps = planInfo().steps, nd = steps.filter(x => x.done).length, now = steps.findIndex(x => !x.done);
+  return '<section class="card today">' + ptResumeHTML()
+    + '<div class="trow"><div class="ring2' + (today >= goal ? ' done' : '') + playCls('ring2:' + dayKey() + ':' + today + ':' + goal) + '"><svg viewBox="0 0 64 64" aria-hidden="true"><circle class="bgc" cx="32" cy="32" r="28"/><circle class="fgc" cx="32" cy="32" r="28" style="stroke-dasharray:' + C.toFixed(1) + ';stroke-dashoffset:' + off + ';--full:' + C.toFixed(1) + '"/></svg><b>' + today + '</b></div>'
+    + '<div class="ttxt"><span>Today</span><b>' + (today >= goal ? 'Goal done: ' + today + ' questions' : today + ' of ' + goal + ' questions') + '</b></div>'
+    + '<div class="streak' + (sk ? '' : ' cold') + '">' + IC.flame + '<span><b>' + (sk ? sk + ' day' + (sk === 1 ? '' : 's') : 'No streak') + '</b><small>' + (sk ? 'streak' : 'start one today') + '</small></span></div></div>'
+    + '<div class="plan"><div class="ph"><span><b>Today’s plan</b> · ' + nd + ' of ' + steps.length + ' done</span>' + satLine() + '</div>'
+    + steps.map((x, i) => '<button class="pstep' + (x.done ? ' done' : '') + (i === now ? ' now' : '') + '" data-act="' + x.act + '"' + (x.k ? ' data-k="' + x.k + '"' : '') + '><span class="pk" aria-hidden="true">' + IC.check + '</span><span class="pt"><b>' + esc(x.b) + '</b><small>' + esc(x.s) + '</small></span>' + (x.done ? '<span class="sr">Done</span>' : '') + IC.chev + '</button>').join('') + '</div>'
+    + '<div class="two"><button class="btn soft" data-act="quick">Quick 5</button><button class="btn soft" data-act="timed-setup">Timed set</button></div>'
+    + '</section>';
+}
+
+/* ---------- 3 more like this: official questions with the same skill and difficulty, else Kite's own */
+async function moreLike() {
+  const s = S.sess, q = curQ(); if (!s || !q || S.moreBusy) return;
+  const inSess = new Set(s.ids), sat = testOf(q) === 'SAT', ids = [];
+  if (sat) {
+    S.moreBusy = true; softRefresh();
+    if (!CB.idx && CB.state !== 'error') await Promise.race([cbReady(), new Promise(r => setTimeout(r, 8000))]);
+    if (CB.idx) {
+      const rows = shuffle(CB.idx.filter(r => r.k === q.k && r.lv === q.lv && !inSess.has(r.id) && !at(r.id))).sort((a, b) => a.act - b.act).slice(0, 6);
+      for (let i = 0; i < rows.length && ids.length < 3; i += 3) {
+        const res = await Promise.all(rows.slice(i, i + 3).map(r => cbLoadQ(r).catch(() => null)));
+        for (const x of res) if (x && ids.length < 3) ids.push(x.id);
+      }
+      if (ids.length) { reindex(); cbSaveLocal(); }
+    }
+    S.moreBusy = false;
+  }
+  if (ids.length < 3) {
+    const own = shuffle(allQ().filter(x => x.k === q.k && !inSess.has(x.id) && ids.indexOf(x.id) < 0))
+      .sort((a, b) => (isRight(a.id) - isRight(b.id)) || (Math.abs(LVO[a.lv] - LVO[q.lv]) - Math.abs(LVO[b.lv] - LVO[q.lv])));
+    for (const x of own) { if (ids.length >= 3) break; ids.push(x.id); }
+  }
+  if (S.sess !== s) return;
+  if (!ids.length) { softRefresh(); toast('No more ' + SK[q.k].short + ' questions to add right now.'); return; }
+  if (s.mode === 'practice') {
+    s.ids.splice(s.i + 1, 0, ...ids); for (const id of ids) s.items[id] = newItem();
+    softRefresh(); toast(ids.length + ' more ' + SK[q.k].short + ' question' + (ids.length === 1 ? '' : 's') + ' coming up next.');
+  } else startPractice(ids, SK[q.k].short + ' · more like this');
+}
+async function cbReady() {
+  if (!CB.idx) await cbIndex();
+  for (let i = 0; i < 300 && CB.state === 'loading'; i++) await new Promise(r => setTimeout(r, 100));
+  return !!CB.idx;
+}
+
+/* ================= SAT practice tests ================= */
+const PT_KEY = 'kiteprep:ptest', PT_OPTS = 'kiteprep:ptopts';
+const PT_LEN = { mini: { RW: [12, 14], M: [11, 18] }, full: { RW: [27, 32], M: [22, 35] } }; /* [questions, minutes] per module */
+const PT_MIX = { m1: { E: 1 / 3, M: 1 / 3, H: 1 / 3 }, H: { E: 0.15, M: 0.35, H: 0.5 }, E: { E: 0.5, M: 0.35, H: 0.15 } };
+const PT_DOM = { RW: { CS: 0.28, II: 0.26, SEC: 0.26, EOI: 0.2 }, M: { ALG: 0.35, ADV: 0.35, PSD: 0.15, GEO: 0.15 } };
+const RW_ORDER = ['wic', 'tsp', 'ctc', 'cid', 'coe', 'inf', 'bnd', 'fss', 'tr', 'rs'];
+const LV_B = { E: -1, M: 0, H: 1 };
+let PT = null, ptLoading = null;
+function ptLoad() { if (PT) return PT; const v = lsGet(PT_KEY); if (v && v.v === 1 && Array.isArray(v.secs) && v.mods) PT = v; return PT; }
+function ptSave() { if (PT) lsSet(PT, PT_KEY); }
+function ptClear() { PT = null; ptLoading = null; try { localStorage.removeItem(PT_KEY); } catch (e) { /* storage unavailable */ } }
+const ptKey = () => PT.secs[PT.si] + (PT.mi + 1);
+const fmtMin = m => m >= 60 ? Math.floor(m / 60) + ' h' + (m % 60 ? ' ' + Math.round(m % 60) + ' min' : '') : Math.round(m) + ' min';
+function ptOpts() { return S.ptOpts || (S.ptOpts = Object.assign({ len: 'mini', secs: 'both', x: 1 }, lsGet(PT_OPTS) || {})); }
+function lastTest() { const T = Store.progress.tests || {}; let b = null; for (const id in T) if (T[id] && T[id].sec && (!b || T[id].t > b.t)) b = T[id]; return b; }
+function ptHeroLine() {
+  const t = lastTest(); if (!t) return '';
+  return t.total ? 'Latest practice test: about ' + t.total + '.' : 'Latest practice test: ' + secShort(t.secs[0]) + ' about ' + t.sec[t.secs[0]].s + '.';
+}
+/* the latest test's questions stay on this device so you can review them */
+function ptPins() {
+  const s = new Set();
+  if (PT) for (const k in PT.mods) for (const id of PT.mods[k].ids || []) s.add(id);
+  const t = lastTest(); if (t) for (const r of t.q || []) s.add(r[0]);
+  return s;
+}
+/* round a list of shares to whole numbers that add up (largest remainder) */
+function lrRound(xs) {
+  const tot = Math.round(xs.reduce((a, b) => a + b, 0)), fl = xs.map(Math.floor);
+  const rem = tot - fl.reduce((a, b) => a + b, 0), order = xs.map((x, i) => [x - Math.floor(x), i]).sort((a, b) => b[0] - a[0]);
+  for (let k = 0; k < rem; k++) fl[order[k % order.length][1]]++;
+  return fl;
+}
+/* how many questions of each domain and difficulty: matches both the domain shares and the difficulty mix */
+function ptBuckets(sec, n, mix) {
+  const doms = Object.keys(PT_DOM[sec]), lvs = ['E', 'M', 'H'];
+  const cap = lrRound(doms.map(d => PT_DOM[sec][d] * n)), need = lrRound(lvs.map(l => mix[l] * n));
+  const cnt = doms.map(() => [0, 0, 0]);
+  for (let step = 0; step < n; step++) {
+    let best = null, bv = -Infinity;
+    doms.forEach((d, i) => { if (cap[i] <= 0) return; lvs.forEach((l, j) => { if (need[j] <= 0) return; const v = PT_DOM[sec][d] * n * mix[l] - cnt[i][j]; if (v > bv) { bv = v; best = [i, j]; } }); });
+    if (!best) break;
+    cnt[best[0]][best[1]]++; cap[best[0]]--; need[best[1]]--;
+  }
+  const out = [];
+  doms.forEach((d, i) => lvs.forEach((l, j) => { if (cnt[i][j]) out.push({ dom: d, lv: l, n: cnt[i][j] }); }));
+  return out;
+}
+function ptOrder(sec, qs) {
+  const lv = q => LVO[q.lv] || 0;
+  return qs.slice().sort(sec === 'RW' ? (a, b) => (RW_ORDER.indexOf(a.k) - RW_ORDER.indexOf(b.k)) || (lv(a) - lv(b)) : (a, b) => lv(a) - lv(b));
+}
+function ptPickKite(sec, n, mix, used) {
+  const pool = BUILT.filter(q => testOf(q) === 'SAT' && secOf(q) === sec && !used.has(q.id)), taken = new Set(), got = [];
+  const take = (pred, k) => {
+    for (const q of shuffle(pool.filter(q => !taken.has(q.id) && pred(q))).sort((a, b) => isRight(a.id) - isRight(b.id))) { if (k <= 0) break; taken.add(q.id); got.push(q); k--; }
+    return k;
+  };
+  for (const b of ptBuckets(sec, n, mix)) {
+    let k = take(q => SK[q.k].dom === b.dom && q.lv === b.lv, b.n);
+    if (k) k = take(q => SK[q.k].dom === b.dom, k);
+    if (k) k = take(q => q.lv === b.lv, k);
+    if (k) take(() => true, k);
+  }
+  return ptOrder(sec, got).map(q => q.id);
+}
+function ptBusy(t) { S.ptBusy = t; const el = document.getElementById('ptbusy'); if (el) el.textContent = t; }
+async function ptLoadCb(sec, n, mix, used) {
+  if (!(await cbReady())) return null;
+  const B = ptBuckets(sec, n, mix);
+  const tier = r => (r.act ? 4 : 0) + (isRight(r.id) ? 2 : at(r.id) ? 1 : 0);
+  const queues = B.map(b => shuffle(CB.idx.filter(r => r.sec === sec && SK[r.k] && SK[r.k].dom === b.dom && r.lv === b.lv && !used.has(r.id))).sort((x, y) => tier(x) - tier(y)));
+  const picks = [];
+  B.forEach((b, bi) => { for (let j = 0; j < b.n && queues[bi].length; j++) picks.push({ bi, row: queues[bi].shift() }); });
+  if (picks.length < n) return null;
+  const got = []; let fails = 0, i = 0;
+  ptBusy('Loading 0 of ' + n + ' questions from College Board…');
+  while (i < picks.length) {
+    const batch = picks.slice(i, i + 6); i += batch.length;
+    const res = await Promise.all(batch.map(p => cbLoadQ(p.row).catch(() => cbLoadQ(p.row)).catch(() => null)));
+    res.forEach((q, j) => {
+      if (q) got.push(q);
+      else { fails++; const rep = queues[batch[j].bi].shift(); if (rep) picks.push({ bi: batch[j].bi, row: rep }); }
+    });
+    ptBusy('Loading ' + got.length + ' of ' + n + ' questions from College Board…');
+    if (fails >= 12) return null;
+  }
+  if (got.length < n) return null;
+  reindex(); cbSaveLocal();
+  return ptOrder(sec, got).map(q => q.id);
+}
+async function ptPrepare() {
+  const P = ptLoad(); if (!P || ptLoading) return;
+  const sec = P.secs[P.si], key = ptKey();
+  if (P.mods[key] && P.mods[key].ids && P.mods[key].ids.length) {
+    if (P.stage === 'load') { P.stage = 'ready'; ptSave(); if (S.view === 'pt') render(); }
+    return;
+  }
+  ptLoading = key; S.ptErr = null; ptBusy('Choosing your questions…');
+  const n = PT_LEN[P.len][sec][0], mix = P.mi === 0 ? PT_MIX.m1 : PT_MIX[P.route[sec] || 'E'];
+  const used = new Set(); for (const k in P.mods) for (const id of P.mods[k].ids || []) used.add(id);
+  let ids = null;
+  if (P.src === 'cb') {
+    try { ids = await ptLoadCb(sec, n, mix, used); } catch (e) { ids = null; }
+    if (PT !== P) { ptLoading = null; return; }
+    if (!ids) {
+      if (P.len === 'mini') { P.src = 'kite'; P.note = 'College Board couldn’t be reached, so this test uses Kite’s own questions.'; }
+      else { ptLoading = null; S.ptErr = 'Couldn’t load the questions from College Board. A full test needs an internet connection.'; if (S.view === 'pt') render(); return; }
+    }
+  }
+  if (!ids) ids = ptPickKite(sec, n, mix, used);
+  const limit = Math.round(PT_LEN[P.len][sec][1] * 60 * (P.x || 1));
+  P.mods[key] = { ids, limit, left: limit };
+  ptLoading = null;
+  if (P.stage === 'load') P.stage = 'ready';
+  ptSave();
+  if (S.view === 'pt' && !S.modal) render();
+}
+function ptStart() {
+  const o = ptOpts();
+  PT = { v: 1, id: 'pt' + Date.now().toString(36), len: o.len === 'full' ? 'full' : 'mini', secs: o.secs === 'both' ? ['RW', 'M'] : [o.secs === 'M' ? 'M' : 'RW'], x: +o.x || 1, src: 'cb', t0: Date.now(), si: 0, mi: 0, stage: 'load', mods: {}, route: {} };
+  ptLoading = null; S.ptErr = null; ptSave();
+  S.view = 'pt'; S.mainAnim = true; render(); window.scrollTo(0, 0);
+  ptPrepare();
+}
+function ptBegin() {
+  const P = ptLoad(); if (!P) return;
+  const key = ptKey(), M = P.mods[key], sec = P.secs[P.si];
+  if (!M) { P.stage = 'load'; ptSave(); render(); ptPrepare(); return; }
+  const ids = M.ids.filter(id => QMAP.has(id));
+  if (ids.length < Math.ceil(M.ids.length / 2)) { delete P.mods[key]; P.stage = 'load'; ptSave(); render(); ptPrepare(); return; }
+  const s = newSess('timed', ids, (sec === 'RW' ? 'R&W' : 'Math') + ' · Module ' + (P.mi + 1), { limit: M.limit, endsAt: Date.now() + (M.left || M.limit) * 1000, pt: key, marks: Object.assign({}, M.marks || {}) });
+  if (M.items) for (const id in M.items) if (s.items[id]) Object.assign(s.items[id], M.items[id]);
+  s.i = Math.max(0, Math.min(M.i || 0, ids.length - 1));
+  P.stage = 'mod'; P.paused = 0; ptSave();
+  S.sess = s; S.ret = 'sat'; S.calc = null; enterPractice();
+}
+/* saves where you are in a module, so a closed app or a pause picks up in the same spot */
+function ptSnap() {
+  const s = S.sess; if (!s || !s.pt || !PT || !PT.mods[s.pt]) return;
+  const M = PT.mods[s.pt], items = {};
+  for (const id of s.ids) { const it = s.items[id]; if (it.sel != null || it.input || it.struck.length || it.secs) items[id] = { sel: it.sel, input: it.input, struck: it.struck, secs: Math.round(it.secs) }; }
+  M.items = items; M.marks = s.marks || {}; M.i = s.i; M.left = Math.max(1, Math.round(remaining()));
+  s.ptSaved = Date.now(); ptSave();
+}
+function ptPause() {
+  const s = S.sess; if (!s || !s.pt || !PT) return;
+  banked(); ptSnap(); PT.stage = 'ready'; PT.paused = 1; ptSave();
+  stopPlayback(); Pad.close(); S.sess = null; S.modal = null; S.calc = null; S.view = 'pt'; S.mainAnim = true; render(); window.scrollTo(0, 0);
+  toast('Test paused. Pick it back up from Home or Tests.');
+}
+function ptModuleDone() {
+  const s = S.sess, P = ptLoad(); if (!s || !P || !P.mods[s.pt]) { S.sess = null; S.view = 'sat'; render(); return; }
+  banked();
+  const M = P.mods[s.pt]; let right = 0;
+  M.res = s.ids.map(id => {
+    const q = QMAP.get(id), it = s.items[id]; if (!q) return null;
+    const answered = q.t === 'mc' ? it.sel != null : !!it.input;
+    const ok = answered && (q.t === 'mc' ? it.sel === q.a : sprOk(q, it.input)), ans = answered ? (q.t === 'mc' ? it.sel : it.input) : null;
+    if (ok) right++;
+    record(q, ok, ans, it.secs);
+    return [id, ok ? 1 : 0, Math.round(it.secs || 0), ans, s.marks && s.marks[id] ? 1 : 0, q.lv, q.k];
+  }).filter(Boolean);
+  M.used = Math.min(M.limit, Math.round(M.limit - remaining())); M.left = 0; M.right = right; delete M.items; delete M.marks;
+  stopPlayback(); Pad.close(); S.sess = null; S.modal = null; S.calc = null;
+  const sec = P.secs[P.si];
+  if (P.mi === 0) { P.route[sec] = right / Math.max(1, M.res.length) >= 0.6 ? 'H' : 'E'; P.mi = 1; P.stage = 'load'; }
+  else if (P.si < P.secs.length - 1) { P.si++; P.mi = 0; P.stage = 'break'; P.breakEnds = Date.now() + 600000; P.breakOver = 0; }
+  else { ptFinish(); return; }
+  ptSave(); S.view = 'pt'; S.mainAnim = true; render(); window.scrollTo(0, 0);
+  ptPrepare();
+  levelCheck();
+}
+function irtTheta(resp) {
+  let best = 0, bestLp = -Infinity;
+  for (let th = -4; th <= 4.0001; th += 0.02) {
+    let lp = -th * th / 2;
+    for (const r of resp) { const p = 1 / (1 + Math.exp(-1.4 * (th - r[0]))); lp += Math.log(r[1] ? p : 1 - p); }
+    if (lp > bestLp) { bestLp = lp; best = th; }
+  }
+  return best;
+}
+/* An estimate, not College Board's scoring: harder questions count for more, and an easier Module 2 tops out lower. */
+function secScore(resp, route, len) {
+  let s = 510 + 110 * irtTheta(resp);
+  if (route === 'E') s = Math.min(s, 620);
+  s = Math.max(200, Math.min(800, Math.round(s / 10) * 10));
+  const r = len === 'mini' ? 70 : 50;
+  return { s, lo: Math.max(200, s - r), hi: Math.min(800, s + r) };
+}
+function ptReport(P) {
+  const rep = { id: P.id, t: Date.now(), len: P.len, x: P.x || 1, src: P.src, secs: P.secs.slice(), sec: {}, dom: {}, q: [] };
+  let tot = 0;
+  for (const sec of P.secs) {
+    const R = { route: P.route[sec] || 'E', m: [] }, resp = [];
+    [1, 2].forEach(mi => {
+      const M = P.mods[sec + mi]; if (!M || !M.res) return;
+      let r = 0;
+      for (const row of M.res) {
+        resp.push([LV_B[row[5]] || 0, row[1]]); r += row[1];
+        const dm = SK[row[6]] && SK[row[6]].dom; if (dm) { const d = rep.dom[dm] = rep.dom[dm] || [0, 0]; d[0] += row[1]; d[1]++; }
+        rep.q.push(row.concat([mi]));
+      }
+      R.m.push([r, M.res.length, M.used || 0, M.limit]);
+    });
+    Object.assign(R, secScore(resp, R.route, P.len));
+    rep.sec[sec] = R; tot += R.s;
+  }
+  if (P.secs.length === 2) { const r = P.len === 'mini' ? 100 : 70; rep.total = tot; rep.tlo = Math.max(400, tot - r); rep.thi = Math.min(1600, tot + r); }
+  return rep;
+}
+function ptFinish() {
+  const P = ptLoad(); if (!P) return;
+  const rep = ptReport(P);
+  queue('progress', { tests: { [rep.id]: rep }, plan: { [dayKey()]: { test: 1, t: Date.now() } } });
+  ptClear(); cbSaveLocal();
+  S.ptRep = rep.id; S.view = 'ptrep'; S.mainAnim = true; render(); window.scrollTo(0, 0);
+  levelCheck();
+}
+function ptResumeHTML() {
+  const P = ptLoad(); if (!P) return '';
+  const sec = P.secs[P.si], M = P.mods[sec + (P.mi + 1)];
+  const what = P.stage === 'break' ? 'On the break before Math' : secName(sec) + ' · Module ' + (P.mi + 1) + (M && M.left && M.left < M.limit ? ' · ' + clock(M.left) + ' left' : '');
+  return '<button class="resume" data-act="pt-resume"><span><b>Resume your practice test</b><small>' + esc(what) + '</small></span>' + IC.arrow + '</button>';
+}
+function ptReviewRows(rep) { return (rep.q || []).filter(r => QMAP.has(r[0])); }
+function ptReview(rep, at0) {
+  const rows = ptReviewRows(rep);
+  if (!rows.length) { toast('Those questions aren’t saved on this device anymore.'); return; }
+  const s = newSess('review', rows.map(r => r[0]), 'Practice test review');
+  for (const r of rows) { const q = QMAP.get(r[0]), it = s.items[r[0]]; if (q.t === 'mc') it.sel = r[3]; else it.input = r[3] == null ? '' : String(r[3]); it.checked = true; it.correct = !!r[1]; it.secs = r[2] || 0; }
+  s.kind = 'pt'; s.i = Math.max(0, Math.min(at0 || 0, rows.length - 1));
+  S.sess = s; S.ret = 'ptrep'; S.calc = null; enterPractice();
+}
+
+/* ---------- views: setup + history, stage screens between modules, score report */
+function satTestHTML() {
+  const o = ptOpts(), cur = ptLoad(), L = PT_LEN[o.len] || PT_LEN.mini, secs = o.secs === 'both' ? ['RW', 'M'] : [o.secs];
+  const mins = secs.reduce((t, s) => t + 2 * L[s][1] * (+o.x || 1), 0) + (secs.length > 1 ? 10 : 0), nq = secs.reduce((t, s) => t + 2 * L[s][0], 0);
+  const b = (key, v, l) => '<button data-act="ptopt" data-key="' + key + '" data-v="' + v + '" aria-pressed="' + (String(o[key]) === String(v)) + '">' + l + '</button>';
+  const T = Store.progress.tests || {}, hist = Object.keys(T).map(k => T[k]).filter(t => t && t.sec).sort((a, c) => c.t - a.t);
+  const hrow = t => { const big = t.total || t.sec[t.secs[0]].s; return '<button class="hrow" data-act="pt-rep" data-v="' + esc(t.id) + '"><span class="hs">' + big + '</span><span class="hm"><b>' + (t.total ? 'Total' : secName(t.secs[0])) + ' · ' + (t.len === 'mini' ? 'Mini' : 'Full') + ' test</b>' + new Date(t.t).toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' }) + (t.total ? ' · R&amp;W ' + t.sec.RW.s + ' · Math ' + t.sec.M.s : '') + '</span>' + IC.chev + '</button>'; };
+  return '<div class="wrap">' + hubHTML('tests')
+    + '<section class="ptitle"><span class="eyebrow">Tests</span><h1>SAT practice test</h1><p>Adaptive like Bluebook: each section has two modules, and how you do on Module 1 decides whether Module 2 is easier or harder. You get an estimated score and a breakdown at the end.</p></section>'
+    + (cur ? '<div style="margin:0 0 14px">' + ptResumeHTML() + '</div>' : '')
+    + '<section class="card ptset" style="padding:18px">'
+    + '<fieldset><legend>Length</legend><div class="choicegrp">' + b('len', 'mini', 'Mini') + b('len', 'full', 'Full length') + '</div></fieldset>'
+    + '<fieldset><legend>Sections</legend><div class="choicegrp">' + b('secs', 'both', 'Both') + b('secs', 'RW', 'Reading &amp; Writing') + b('secs', 'M', 'Math') + '</div></fieldset>'
+    + '<fieldset><legend>Time</legend><div class="choicegrp">' + b('x', 1, 'Standard') + b('x', 1.5, '1.5× time') + b('x', 2, '2× time') + '</div></fieldset>'
+    + '<div class="ptinfo"><b>' + nq + ' questions · about ' + fmtMin(mins) + '</b><span>' + secs.map(s => secName(s) + ': 2 modules of ' + L[s][0] + ' questions, ' + Math.round(L[s][1] * (+o.x || 1)) + ' minutes each').join('. ') + '.' + (secs.length > 1 ? ' A 10-minute break between sections.' : '') + '</span></div>'
+    + '<p class="ptnote">Questions come live from College Board’s SAT question bank, skipping ones from its Bluebook tests when it can. ' + (o.len === 'mini' ? 'If College Board can’t be reached, Kite uses its own questions.' : 'A full test needs an internet connection.') + ' You can pause, but try to finish in one sitting like the real thing.</p>'
+    + '<div class="more2"><button class="btn primary" data-act="pt-start"' + (cur ? ' disabled' : '') + '>' + (cur ? 'Finish your current test first' : 'Start the test') + '</button></div></section>'
+    + (hist.length ? '<section class="section"><h2>Your practice scores</h2><div class="pthist">' + hist.slice(0, 12).map(hrow).join('') + '</div></section>' : '')
+    + '<section class="section"><h2>Test tools</h2><ul class="tgl"><li><b>Mark for review</b> with the bookmark, then jump around with the question grid.</li><li><b>Cross out</b> choices with the letter buttons on the right.</li><li><b>Desmos</b> and the <b>reference sheet</b> are in every Math question.</li><li><b>Hide the timer</b> by tapping it. You’ll get a heads-up at 5 minutes left.</li></ul>'
+    + '<p class="ptnote">Want official scores? Take a full practice test in College Board’s <a href="https://bluebook.collegeboard.org/students/practice" target="_blank" rel="noopener noreferrer">Bluebook app</a>.</p></section>'
+    + '</div>';
+}
+function ptStageHTML() {
+  const P = ptLoad(); if (!P) { S.view = 'sat'; return satTestHTML(); }
+  const sec = P.secs[P.si], key = ptKey(), M = P.mods[key];
+  let body;
+  if (P.stage === 'break') {
+    const left = Math.max(0, (P.breakEnds - Date.now()) / 1000);
+    body = aggieSVG({ pose: 'sleep', hat: SET.party }) + '<span class="ptmodtag">Break · 10 minutes</span><h1>Take ten. Aggie is.</h1><p>Stand up, stretch, get some water. ' + secName(sec) + ' starts after the break' + (sec === 'M' ? ', with Desmos and the reference sheet in every question' : '') + '.</p>'
+      + '<div class="btimer" id="ptbreak" role="timer">' + clock(left) + '</div><div class="more2"><button class="btn primary" data-act="pt-next">' + (left > 0 ? 'Skip the rest of the break' : 'Start ' + secName(sec)) + '</button></div>';
+  } else if (!M || P.stage === 'load') {
+    if (!ptLoading && !S.ptErr) Promise.resolve().then(ptPrepare);
+    body = aggieSVG({ hat: SET.party }) + '<span class="ptmodtag">' + secName(sec) + ' · Module ' + (P.mi + 1) + '</span>'
+      + (S.ptErr ? '<h1>That didn’t load</h1><p>' + esc(S.ptErr) + '</p><div class="more2"><button class="btn primary" data-act="pt-retry">Try again</button>' + (P.len === 'full' && P.si === 0 && P.mi === 0 ? '<button class="btn" data-act="pt-kite">Take a mini test with Kite’s questions</button>' : '') + '<button class="btn" data-act="pt-quit-ask">Quit test</button></div>'
+        : '<h1>Getting your questions ready</h1><p id="ptbusy" role="status">' + esc(S.ptBusy || 'Choosing your questions…') + '</p><span class="spin" aria-hidden="true"></span>');
+  } else {
+    const resume = M.left && M.left < M.limit;
+    body = aggieSVG({ hat: SET.party }) + '<span class="ptmodtag">' + secName(sec) + '</span>'
+      + '<h1>' + (resume ? 'Ready when you are' : 'Module ' + (P.mi + 1) + ' of 2') + '</h1>'
+      + '<p>' + M.ids.length + ' questions · ' + (resume ? clock(M.left) + ' left in Module ' + (P.mi + 1) : Math.round(M.limit / 60) + ' minutes') + '.' + (P.mi && !resume ? ' This module was picked from how you did on Module 1.' : '') + '</p>'
+      + (!resume && P.si === 0 && P.mi === 0 ? '<p class="ptnote">Move around and change answers as much as you want until you submit the module. Bookmark anything you want to come back to.</p>' : '')
+      + (P.note ? '<p class="ptwarn">' + esc(P.note) + '</p>' : '')
+      + '<div class="more2"><button class="btn primary" data-act="pt-go">' + (resume ? 'Resume Module ' : 'Start Module ') + (P.mi + 1) + '</button><button class="btn" data-act="pt-quit-ask">Quit test</button></div>';
+  }
+  return '<div class="wrap"><div class="ptstage">' + body + '</div></div>';
+}
+function ptSecRow(rep, sec) {
+  const R = rep.sec[sec], r = R.m.reduce((t, m) => t + m[0], 0), n = R.m.reduce((t, m) => t + m[1], 0);
+  return '<div class="secrow"><span class="sn2">' + secName(sec) + '</span><span class="ss">' + R.s + '</span><small>' + r + ' of ' + n + ' right · ' + (R.route === 'H' ? 'harder' : 'easier') + ' Module 2</small><small>Likely ' + R.lo + '–' + R.hi + '</small></div>';
+}
+function ptRepHTML() {
+  const T = Store.progress.tests || {}, rep = (S.ptRep && T[S.ptRep]) || lastTest();
+  if (!rep) { S.view = 'sat'; return satTestHTML(); }
+  S.ptRep = rep.id;
+  const both = rep.secs.length === 2, one = rep.sec[rep.secs[0]];
+  const big = both ? rep.total : one.s, lo = both ? rep.tlo : one.lo, hi = both ? rep.thi : one.hi;
+  const avail = new Map(ptReviewRows(rep).map((r, i) => [r[0], i]));
+  const by = {}; for (const r of rep.q) { const b = by[r[6]] = by[r[6]] || [0, 0]; b[1]++; if (!r[1]) b[0]++; }
+  const weak = Object.keys(by).filter(k => SK[k] && by[k][0]).sort((a, c) => (by[c][0] - by[a][0]) || (by[c][0] / by[c][1] - by[a][0] / by[a][1]))[0];
+  const miss = rep.q.filter(r => !r[1]).length;
+  let slow = 0; for (const r of rep.q) { const sec = SK[r[6]] ? DOM[SK[r[6]].dom].sec : 'RW'; if (r[2] > 2 * TARGET[sec] * (rep.x || 1)) slow++; }
+  const blank = rep.q.filter(r => r[3] == null).length;
+  const tip = blank ? blank + ' question' + (blank === 1 ? ' was' : 's were') + ' left blank. On the real SAT there’s no penalty for guessing, so always pick something.'
+    : slow ? slow + ' question' + (slow === 1 ? '' : 's') + ' took more than twice the usual pace. Next time, mark long ones, guess, and come back if there’s time.'
+    : 'Your pacing looks steady. Use any time left at the end to recheck marked questions.';
+  const qn = {}; const label = r => { const k = r[6], sec = SK[k] ? DOM[SK[k].dom].sec : 'RW', mk = sec + r[7]; qn[mk] = (qn[mk] || 0) + 1; return secShort(sec) + ' M' + r[7] + ' · Q' + qn[mk]; };
+  return '<div class="wrap">' + hubHTML('tests')
+    + '<section class="ptitle"><span class="eyebrow">' + (rep.len === 'mini' ? 'Mini' : 'Full') + ' SAT practice test · ' + new Date(rep.t).toLocaleDateString('en-US', { month: 'short', day: 'numeric' }) + (rep.x > 1 ? ' · ' + rep.x + '× time' : '') + '</span>'
+    + '<div class="score3"><span class="tot">' + big + '</span><span class="rng">' + (both ? 'Estimated total' : 'Estimated ' + secName(rep.secs[0])) + ' · likely ' + lo + '–' + hi + '</span></div></section>'
+    + '<div class="secs2">' + rep.secs.map(sec => ptSecRow(rep, sec)).join('') + '</div>'
+    + '<section class="section"><h2>Knowledge and skills</h2>' + rep.secs.map(sec => '<h3 class="sm">' + secName(sec) + '</h3><div class="kstbl">' + Object.keys(DOM).filter(dm => DOM[dm].sec === sec && DOM[dm].test === 'SAT' && rep.dom[dm]).map(dm => { const d = rep.dom[dm]; return '<div class="ksrow"><span class="kn">' + esc(DOM[dm].name) + '</span><span class="kv">' + d[0] + ' of ' + d[1] + '</span><span class="kb"><i style="width:' + Math.round(d[0] / d[1] * 100) + '%"></i></span></div>'; }).join('') + '</div>').join('') + '</section>'
+    + '<section class="section"><h2>Pacing</h2><div class="pace">' + rep.secs.map(sec => rep.sec[sec].m.map((m, i) => '<div>' + secName(sec) + ' · Module ' + (i + 1) + ': <b>' + clock(m[2]) + '</b> of ' + clock(m[3]) + ' · about <b>' + Math.round(m[2] / Math.max(1, m[1])) + ' s</b> a question</div>').join('')).join('') + '<div class="muted">' + esc(tip) + '</div></div></section>'
+    + '<section class="section"><h2>Review your answers</h2><div class="listhead"><span>' + miss + ' missed of ' + rep.q.length + '</span>' + (avail.size ? '<button class="btn small primary" data-act="pt-review" data-i="0">Review all</button>' : '') + '</div><ol class="qlist">'
+    + rep.q.map(r => { const ok = !!r[1], k = r[6], ai = avail.get(r[0]), lab = label(r);
+      const inner = '<span class="st ' + (ok ? 'ok' : 'no') + '" aria-label="' + (ok ? 'Correct' : 'Missed') + '">' + (ok ? '✓' : '✕') + '</span><span style="min-width:0"><span class="qname">' + lab + ' · ' + esc(SK[k] ? SK[k].short : k) + '</span><span class="qmeta">' + (LV[r[5]] || '') + ' · ' + clock(r[2]) + (r[3] == null ? ' · blank' : '') + (r[4] ? ' · marked' : '') + (ai == null ? ' · not saved on this device' : '') + whyTag(r[0]) + '</span></span><span class="qright">' + lvm(r[5] || 'M') + '</span>';
+      return '<li>' + (ai == null ? '<div class="qrow off">' + inner + '</div>' : '<button class="qrow" data-act="pt-review" data-i="' + ai + '">' + inner + '</button>') + '</li>'; }).join('') + '</ol></section>'
+    + '<div class="more2">' + (weak ? '<button class="btn primary" data-act="mskill" data-k="' + weak + '">Practice ' + esc(SK[weak].short) + '</button>' : '') + '<button class="btn" data-act="go" data-v="sat">New practice test</button></div>'
+    + '<p class="foot">This score is Kite Prep’s estimate from your answers: harder questions count for more, and an easier Module 2 tops out lower, the same idea as the real SAT. It isn’t an official College Board score.' + (rep.src === 'kite' ? ' This test used Kite’s own practice questions.' : ' Questions and explanations come from College Board’s SAT question bank.') + '</p>'
+    + '</div>';
+}
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') ptSnap(); });
+
+/* ---------- mistakes: reviews due today, an error log by reason, and the list */
+function mistakeList() {
+  const all = missedIds(), f = S.whyF || 'all';
+  if (f === 'all') return all;
+  const ids = all.filter(id => (whyOf(id) || 'none') === f);
+  return ids.length ? ids : all;
+}
+function mistakesHTML() {
+  const all = missedIds(), due = dueIds();
+  let h = '<div class="wrap">' + hubHTML('practice') + '<div class="ptitle"><h1>Mistakes</h1><p>Questions you got wrong on your latest try. Get one right and it leaves this list. Misses also come back for review a day later, then 3 and 7 days after that, so the fix sticks.</p></div>';
+  if (due.length) h += '<div class="duebar"><span class="dn">' + due.length + '</span><span class="dt2"><b>Due for review today</b><small>Each right answer pushes a question further out, until it’s done.</small></span><button class="btn small primary" data-act="rev-due">Review ' + Math.min(10, due.length) + '</button></div>';
+  if (!all.length) return h + '<div class="empty">' + aggieSVG({ pose: 'sleep', cls: 'agnap', hat: SET.party }) + '<b>Nothing to fix right now</b>Aggie’s napping. Missed questions land here so you can retry them.<div style="margin-top:14px"><button class="btn primary" data-act="weak">Practice my weak spots</button></div></div></div>';
+  const cnt = {}; let tagged = 0;
+  for (const id of all) { const w = whyOf(id); if (w) { cnt[w] = (cnt[w] || 0) + 1; tagged++; } }
+  if (S.whyF && S.whyF !== 'all' && !(S.whyF === 'none' ? all.length > tagged : cnt[S.whyF])) S.whyF = 'all';
+  const f = S.whyF || 'all', ids = mistakeList();
+  const chip = (v, l, n) => '<button data-act="whyf" data-v="' + v + '" aria-pressed="' + (f === v) + '">' + l + ' <b>' + n + '</b></button>';
+  if (tagged) {
+    const top = Object.keys(cnt).sort((a, b) => cnt[b] - cnt[a])[0];
+    h += '<div class="wsum" role="group" aria-label="Filter mistakes by reason">' + chip('all', 'All', all.length) + WHY.filter(w => cnt[w[0]]).map(w => chip(w[0], w[1], cnt[w[0]])).join('') + (all.length > tagged ? chip('none', 'Not tagged', all.length - tagged) : '') + '</div>'
+      + '<div class="winsight"><b>Most common: ' + WHY_NAME[top].toLowerCase() + '.</b> ' + WHY_TIP[top] + '</div>';
+  } else h += '<p class="ptnote" style="margin:10px 0 4px">After a miss, tag why it happened. Patterns show up here, so you know what to fix first.</p>';
+  const nv = ids.filter(id => Vid.has(QMAP.get(id))).length;
+  h += '<div class="listhead"><span>' + ids.length + ' to fix</span><span class="acts">' + (nv ? '<button class="btn small" data-act="v-list">' + IC.play + 'Math videos · ' + nv + '</button>' : '') + '<button class="btn small primary" data-act="retry-all">Retry ' + (f === 'all' ? 'all' : 'these') + '</button></span></div>';
+  const by = {}; for (const id of ids) { const q = QMAP.get(id); (by[q.k] = by[q.k] || []).push(q); }
+  const pertFirst = daysUntil(PERT_DAY) >= 0 ? 1 : -1;
+  const order = Object.keys(by).sort((a, b) => pertFirst * ((skillTest(b) === 'PERT') - (skillTest(a) === 'PERT')) || by[b].length - by[a].length);
+  for (const k of order) {
+    h += '<section class="mgroup"><header><h2>' + esc(SK[k].name) + ' · ' + by[k].length + ' <span class="sec">' + skillTest(k) + '</span></h2><div class="acts"><button class="btn small" data-act="lesson" data-k="' + k + '">Lesson</button><button class="btn small" data-act="retry-skill" data-k="' + k + '">Retry</button>'
+      + (S.ai ? '<button class="btn small" data-act="gen" data-k="' + k + '" data-id="' + esc(by[k][0].id) + '"' + (S.genBusy ? ' disabled' : '') + '>Make 3 new</button>' : '') + '</div></header>'
+      + '<ol class="qlist">' + by[k].map(q => qRow(q, 'missed')).join('') + '</ol></section>';
+  }
+  if (S.genBusy) h += genMsgHTML();
+  return h + '</div>';
 }
 
 /* ================= UI state ================= */
@@ -4559,7 +5675,7 @@ const IC = {
   redo: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.4-5.7"/><path d="M4 4v4h4"/></svg>',
   check: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',
   kitesm: '<svg viewBox="0 0 26 34" aria-hidden="true"><path style="fill:var(--kite-a)" d="M13 1 23 12 13 26 3 12Z"/><path style="fill:var(--kite-b)" d="M13 1 23 12H13Z"/><path style="fill:var(--kite-c)" d="M13 12H3L13 26Z"/><path d="M13 26c-3 3 2 4-1 7" fill="none" stroke="currentColor" stroke-opacity=".5" stroke-width="1.3" stroke-linecap="round"/></svg>',
-  logo: '<svg viewBox="0 0 40 40" aria-hidden="true" class="kite"><defs><linearGradient id="kpg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5A86FF"/><stop offset="1" stop-color="#2142D2"/></linearGradient></defs><rect width="40" height="40" rx="11" fill="url(#kpg)"/><g transform="rotate(-14 21 17)"><path d="M21 5.2 29.6 15.2 21 29 12.4 15.2Z" fill="#FFFFFF"/><path d="M21 5.2 29.6 15.2H21ZM21 15.2H12.4L21 29Z" fill="#C7D6FF"/></g><path d="M24.3 28.6c-1.3 3.6-4.6 4.2-6.6 3.1s-4.9-1.2-6.5 1.9" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round"/><path d="M19.4 30.4l-2.5-.9.6 2.6zM14.2 31.3l-2.3-1.2.3 2.6z" fill="#FFC93C"/></svg>',
+  logo: '<svg viewBox="0 0 40 40" aria-hidden="true" class="kite"><defs><linearGradient id="kpg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8A63FF"/><stop offset="1" stop-color="#4E2BC4"/></linearGradient></defs><rect width="40" height="40" rx="11" fill="url(#kpg)"/><g transform="translate(-2.3 5.8) scale(.318)"><path d="M38 50 41 14 64 37Z" fill="#1C1720"/><path d="M102 50 99 14 76 37Z" fill="#1C1720"/><path d="M44 40 45.5 22.5 57 35Z" fill="#F2A7B8"/><path d="M96 40 94.5 22.5 83 35Z" fill="#F2A7B8"/><ellipse cx="70" cy="60" rx="35" ry="29" fill="#1C1720"/><ellipse cx="56" cy="58" rx="8" ry="8.6" fill="#F4C430"/><ellipse cx="84" cy="58" rx="8" ry="8.6" fill="#F4C430"/><ellipse cx="56" cy="58" rx="2.4" ry="6.6" fill="#160F1A"/><ellipse cx="84" cy="58" rx="2.4" ry="6.6" fill="#160F1A"/><path d="M66 68h8l-4 4.6Z" fill="#F29BB0"/></g></svg>',
 };
 const lvm = lv => '<span class="lvm ' + lv + '" title="' + LV[lv] + '" aria-label="' + LV[lv] + '"><i></i><i></i><i></i></span>';
 
@@ -4571,7 +5687,7 @@ function render() {
   let h;
   if (S.view === 'practice') h = practiceHTML();
   else {
-    const views = { home: homeHTML, pert: pertHTML, desmos: dzHTML, bank: bankHTML, cb: cbHTML, strat: stratHTML, mistakes: mistakesHTML, words: wordsHTML, tests: testsHTML, results: resultsHTML, presults: pertResultsHTML };
+    const views = { home: homeHTML, pert: pertHTML, desmos: dzHTML, bank: bankHTML, cb: cbHTML, strat: stratHTML, mistakes: mistakesHTML, words: wordsHTML, tests: testsHTML, results: resultsHTML, presults: pertResultsHTML, sat: satTestHTML, pt: ptStageHTML, ptrep: ptRepHTML };
     h = barHTML() + '<main class="' + (S.mainAnim && motionOn() ? 'fresh' : '') + '">' + (views[S.view] || homeHTML)() + '</main>';
     S.mainAnim = false;
   }
@@ -4599,11 +5715,11 @@ function syncHTML() {
 function paintSync() { const el = document.getElementById('sync'); if (el) el.outerHTML = syncHTML(); }
 function barHTML() {
   const miss = missedIds().length, d = daysUntil(PERT_DAY);
-  const HUB = { bank: 'bank', cb: 'bank', mistakes: 'bank', results: 'bank', tests: 'tests', pert: 'tests', presults: 'tests', strat: 'home' };
+  const HUB = { bank: 'bank', cb: 'bank', mistakes: 'bank', results: 'bank', tests: 'sat', pert: 'sat', presults: 'sat', pt: 'sat', ptrep: 'sat', strat: 'home' };
   const on = HUB[S.view] || S.view;
   const tab = (v, icon, lab, badge, bcls) => '<button class="tab" data-act="go" data-v="' + v + '"' + (on === v ? ' aria-current="page"' : '') + '><span class="ti">' + IC[icon] + '</span><span>' + lab + '</span>' + (badge ? '<span class="badge' + (bcls ? ' ' + bcls : '') + '">' + badge + '</span>' : '') + '</button>';
   return '<header class="bar"><div class="wrap"><button class="brand" data-act="go" data-v="home" aria-label="Kite Prep home">' + IC.logo + '<span class="wm"><b>Kite</b><i>Prep</i></span></button>'
-    + '<nav class="tabs" aria-label="Sections">' + tab('home', 'home', 'Home') + tab('bank', 'practice', 'Practice', miss) + tab('desmos', 'graph', 'Desmos') + tab('tests', 'test', 'Tests', d >= 0 && d <= 9 ? (d === 0 ? 'Today' : d + 'd') : '', 'p') + tab('words', 'words', 'Words') + '</nav>'
+    + '<nav class="tabs" aria-label="Sections">' + tab('home', 'home', 'Home') + tab('bank', 'practice', 'Practice', miss) + tab('desmos', 'graph', 'Desmos') + tab('sat', 'test', 'Tests', d >= 0 && d <= 9 ? (d === 0 ? 'Today' : d + 'd') : '', 'p') + tab('words', 'words', 'Words') + '</nav>'
     + syncHTML() + '<button class="iconbtn gear" data-act="settings" aria-label="Settings">' + IC.gear + '</button></div></header>';
 }
 function hubHTML(kind) {
@@ -4611,7 +5727,7 @@ function hubHTML(kind) {
     const miss = missedIds().length;
     return '<div class="hub"><div class="seg" role="group" aria-label="Practice"><button data-act="go" data-v="bank" aria-pressed="' + (S.view === 'bank') + '">Questions</button><button data-act="go" data-v="cb" aria-pressed="' + (S.view === 'cb') + '">Official</button><button data-act="go" data-v="mistakes" aria-pressed="' + (S.view === 'mistakes') + '">Mistakes' + (miss ? '<span class="hb">' + miss + '</span>' : '') + '</button></div></div>';
   }
-  return '<div class="hub"><div class="seg" role="group" aria-label="Tests">' + TESTS.map(t => '<button data-act="go" data-v="tests" data-sub="' + t.id + '" aria-pressed="' + (S.view === 'tests' && S.testSub === t.id) + '">' + esc(t.short) + '</button>').join('')
+  return '<div class="hub"><div class="seg" role="group" aria-label="Tests"><button data-act="go" data-v="sat" aria-pressed="' + (S.view === 'sat' || S.view === 'pt' || S.view === 'ptrep') + '">SAT test</button>' + TESTS.map(t => '<button data-act="go" data-v="tests" data-sub="' + t.id + '" aria-pressed="' + (S.view === 'tests' && S.testSub === t.id) + '">' + esc(t.short) + '</button>').join('')
     + '<button data-act="go" data-v="pert" aria-pressed="' + (S.view === 'pert') + '">PERT</button></div></div>';
 }
 
@@ -4654,53 +5770,16 @@ function kiteProgress() {
   for (const id in Store.progress.attempts || {}) if (isCb(id)) { tot++; if (isRight(id)) ok++; }
   return { tot, ok, p: tot ? ok / tot : 0 };
 }
-function skyHeroHTML() {
-  const k = kiteProgress(), y = Math.round(150 - k.p * 86);
-  const stars = [[8, 14, 0], [18, 34, 1.2, 'b'], [30, 10, 2.1], [41, 28, .6], [52, 8, 1.7, 'b'], [63, 22, 2.6], [36, 46, 1.1], [12, 52, 2.9], [24, 64, .3], [47, 60, 1.9, 'b'], [70, 44, 2.4], [58, 70, .9]];
-  const cloud = '<svg width="132" height="56" viewBox="0 0 132 56" aria-hidden="true"><g fill="currentColor"><circle cx="38" cy="34" r="20"/><circle cx="66" cy="24" r="24"/><circle cx="96" cy="34" r="18"/><rect x="20" y="34" width="94" height="20" rx="10"/></g></svg>';
-  const kite = '<svg class="kitefly' + (motionOn() && !PLAYED.has('kite') ? ' launch' : '') + '" viewBox="0 0 104 120" role="img" aria-label="Your kite: ' + k.ok + ' of ' + k.tot + ' SAT questions right"><path class="str" d="M52 62 C88 118 118 180 150 260" fill="none" stroke-width="1.5"/><g class="kb">'
-    + '<path d="M52 4 90 50 52 112 14 50Z" style="fill:var(--kite-a)"/><path d="M52 4 90 50H52Z" style="fill:var(--kite-b)"/><path d="M52 50H14L52 112Z" style="fill:var(--kite-c)"/><path d="M52 4V112M14 50H90" fill="none" stroke="#10233F" stroke-opacity=".22" stroke-width="2"/>'
-    + '<g class="kt"><path d="M52 112C38 128 64 142 48 158 38 170 56 182 44 196" fill="none" stroke="currentColor" stroke-opacity=".5" stroke-width="2" stroke-linecap="round"/><path d="M50 133l-9-5 1 10ZM50 133l9-5-1 10Z" style="fill:var(--kite-b)"/><path d="M47 165l-9-5 1 10ZM47 165l9-5-1 10Z" style="fill:var(--kite-a)"/></g></g></svg>';
-  PLAYED.add('kite');
-  let head, sub;
-  if (PRO) {
-    head = k.p < 0.02 ? 'Your kite is at ' + PRO.total : 'Your kite is climbing';
-    sub = PRO.goal > PRO.total ? (PRO.goal - PRO.total) + ' points to your goal. Every question you get right lifts it.' : 'You’re at your goal. Raise it in Settings to keep climbing.';
-  } else {
-    head = 'Launch your kite';
-    sub = 'Add your last SAT scores below to set your goal line.';
-  }
-  return '<section class="skyhero" style="--kite-y:' + y + 'px;--goal-y:70px">'
-    + '<div class="stars" aria-hidden="true">' + stars.map(st => '<i class="' + (st[3] || '') + '" style="left:' + st[0] + '%;top:' + st[1] + '%;animation-delay:' + st[2] + 's"></i>').join('') + '</div>'
-    + '<div class="sun" aria-hidden="true"></div><div class="moon" aria-hidden="true"></div>'
-    + '<div class="cloud" style="top:132px;animation-delay:-18s">' + cloud + '</div><div class="cloud c2" style="top:208px;animation-delay:-40s">' + cloud.replace('width="132" height="56"', 'width="92" height="39"') + '</div>'
-    + (PRO ? '<div class="goalline" aria-hidden="true"></div><span class="goaltag">GOAL ' + PRO.goal + '</span>' : '')
-    + kite
-    + '<svg class="hills" viewBox="0 0 390 92" preserveAspectRatio="none" aria-hidden="true"><path class="h1" d="M0 30C70-8 150 0 214 30 262 52 324 22 390 12V92H0Z"/><path class="h2" d="M0 64C84 36 172 42 240 62 300 80 352 60 390 56V92H0Z"/></svg>'
-    + '<div class="skycopy"><span class="hi">' + esc(greeting()) + '</span><h1>' + head + '</h1><p>' + sub + '</p></div>'
-    + '</section>';
-}
-function todayHTML() {
-  const today = (Store.progress.days || {})[dayKey()] || 0, goal = SET.goal || 15, rp = Math.min(1, today / goal);
-  const C = 2 * Math.PI * 28, off = (C * (1 - rp)).toFixed(1), sk = streak(), focus = focusList(3, 'SAT');
-  return '<section class="card today">'
-    + '<div class="trow"><div class="ring2' + (today >= goal ? ' done' : '') + playCls('ring2:' + dayKey() + ':' + today + ':' + goal) + '"><svg viewBox="0 0 64 64" aria-hidden="true"><circle class="bgc" cx="32" cy="32" r="28"/><circle class="fgc" cx="32" cy="32" r="28" style="stroke-dasharray:' + C.toFixed(1) + ';stroke-dashoffset:' + off + ';--full:' + C.toFixed(1) + '"/></svg><b>' + today + '</b></div>'
-    + '<div class="ttxt"><span>Today</span><b>' + (today >= goal ? 'Goal done: ' + today + ' questions' : today + ' of ' + goal + ' questions') + '</b></div>'
-    + '<div class="streak' + (sk ? '' : ' cold') + '">' + IC.flame + '<span><b>' + (sk ? sk + ' day' + (sk === 1 ? '' : 's') : 'No streak') + '</b><small>' + (sk ? 'streak' : 'start one today') + '</small></span></div></div>'
-    + '<button class="btn primary bigbtn" data-act="weak"><span><b>Practice my weak spots</b><small>10 questions · ' + focus.map(k => esc(SK[k].short)).join(', ') + '</small></span>' + IC.arrow + '</button>'
-    + '<div class="two"><button class="btn soft" data-act="quick">Quick 5</button><button class="btn soft" data-act="timed-setup">Timed set</button></div>'
-    + '</section>';
-}
 function homeHTML() {
   const st = skillStats(), focus = focusList(3, 'SAT');
   let answered = 0; for (const id in Store.progress.attempts) { const q = QMAP.get(id); if (isCb(id) || (q && testOf(q) === 'SAT')) answered++; }
   const d = daysUntil(PERT_DAY);
   const frows = focus.map(k => {
-    const s = st[k], m = mastery(s), sk = SK[k];
+    const s = st[k], ml = mLevel(k), sk = SK[k];
     const sub = s.att ? (s.cor + ' of ' + s.total + ' right · ' + Math.round(s.cor / s.att * 100) + '% when tried') : (s.total + ' questions · not started');
     return '<li class="frow"><div><div class="fname">' + esc(sk.name) + ' <span class="sec">' + secShort(DOM[sk.dom].sec) + '</span></div><div class="fsub">' + sub + '</div></div>'
-      + '<span class="pill ' + m.cls + '">' + m.lab + '</span>'
-      + '<div class="fact"><button class="btn small" data-act="lesson" data-k="' + k + '">' + IC.lesson + 'Watch lesson</button><button class="btn small primary" data-act="skill" data-k="' + k + '">Practice</button></div></li>';
+      + '<span class="pill m' + ml + '">' + ML[ml] + '</span>'
+      + '<div class="fact"><button class="btn small" data-act="lesson" data-k="' + k + '">' + IC.lesson + 'Watch lesson</button><button class="btn small primary" data-act="mskill" data-k="' + k + '">Practice</button></div></li>';
   }).join('');
   const sec = s => {
     const doms = Object.keys(DOM).filter(dm => DOM[dm].sec === s && DOM[dm].test === 'SAT');
@@ -4716,18 +5795,20 @@ function homeHTML() {
   const xp = xpTotal(), L = levelOf(xp), lo = levelFloor(L), hi = levelFloor(L + 1), pct = Math.round((xp - lo) / (hi - lo) * 100);
   const banner = d >= 0 ? '<button class="pbanner" data-act="go" data-v="pert"><span class="pb-k">PERT · ' + pertDateLabel() + ' · IRSC Pruitt</span><span class="pb-t">' + whenLabel(d) + '</span><span class="pb-go">PERT prep ›</span></button>' : '';
   const test0 = TESTS[0];
-  return '<div class="skyhome">' + skyHeroHTML() + '<div class="wrap">' + todayHTML()
+  return '<div class="skyhome">' + catHeroHTML() + '<div class="wrap">' + todayHTML()
     + (PRO ? '' : '<section class="hero setup"><div><div class="eyebrow">Your SAT</div><h2>Add your last SAT scores</h2><p class="lede" style="margin:4px 0 0">They set your goal line and focus list. They stay on this device.</p></div>' + meBox(false, true) + '<button class="movebtn" data-act="settings" data-v="xfer">Used Kite Prep on another device? Bring your progress over ›</button></section>')
+    + (planInfo().steps.some(x => x.qotd) ? '' : qotdHTML())
     + '<div class="tiles"><button class="tile" data-act="go" data-v="desmos"><span class="tic g">' + IC.graph + '</span><span><b>Desmos Lab</b><small>' + dzN + ' of ' + dzT + ' moves</small></span></button>'
     + '<button class="tile" data-act="go" data-v="mistakes"><span class="tic r">' + IC.redo + '</span><span><b>Fix mistakes</b><small>' + (missN ? missN + ' to retry' : 'All clear') + '</small></span></button>'
     + '<button class="tile" data-act="go" data-v="cb"><span class="tic b">' + IC.practice + '</span><span><b>Official questions</b><small>' + (CB.idx ? CB.idx.length.toLocaleString('en-US') : '3,700+') + ' from College Board</small></span></button>'
     + '<button class="tile" data-act="go" data-v="strat"><span class="tic y">' + IC.lesson + '</span><span><b>Strategies</b><small>From James Lu SAT</small></span></button></div>'
     + banner
+    + '<button class="tile row" data-act="go" data-v="sat"><span class="tic b">' + IC.test + '</span><span class="tt"><b>SAT practice test</b><small>' + (lastTest() ? esc(ptHeroLine().replace('Latest practice test: ', 'Last one: ').replace(/\.$/, '')) + ' · adaptive like Bluebook' : 'Adaptive like Bluebook, with an estimated score') + '</small></span>' + IC.chev + '</button>'
     + '<button class="tile row" data-act="go" data-v="tests" data-sub="' + test0.id + '"><span class="tic y">' + IC.test + '</span><span class="tt"><b>' + esc(test0.short) + '</b><small>Study guide and ' + GP_PAPERS.length + ' practice papers</small></span>' + IC.chev + '</button>'
     + '<div class="card lvline"><span class="lvbadge">' + L + '</span><div class="lvl-t"><b>Level ' + L + '</b><span>' + xp + ' XP · ' + (hi - xp) + ' to level ' + (L + 1) + '</span><div class="lvbar' + playCls('lv:' + xp) + '"><i style="width:' + pct + '%"></i></div></div></div>'
     + '<section class="section"><h2>Focus next</h2><p class="lede">' + (answered ? 'Picked from the questions you’ve missed most.' : 'Starting with the skills that raise a mid-range section score fastest. As you practice, this list follows your misses.') + '</p><ul class="focus">' + frows + '</ul></section>'
-    + '<section class="section"><h2>All SAT skills</h2><p class="lede">Bars fill as you get each skill’s questions right. Tap a skill to practice it.</p><div class="skillmap">' + sec('RW') + sec('M') + '</div></section>'
-    + '<p class="foot">Kite’s own questions are original practice written in the Digital SAT and PERT formats. The Official tab in Practice loads real questions from College Board’s free SAT question bank. SAT skill names follow the official score report, so you can match them to yours.</p>'
+    + masteryHTML()
+    + '<p class="foot">Kite’s own questions are original practice written in the Digital SAT and PERT formats. The Official tab in Practice loads real questions from College Board’s free SAT question bank. SAT skill names follow the official score report, so you can match them to yours. Practice test scores are estimates, not official scores.</p>'
     + '</div></div>';
 }
 
@@ -4775,7 +5856,7 @@ function dzHTML() {
     + '</ul><p class="srcs">This pad works like Desmos for these moves, but it’s a practice copy, not Desmos itself. Use the <a href="https://www.desmos.com/calculator" target="_blank" rel="noopener noreferrer">real Desmos</a> and the practice tests in Bluebook too.</p></section></div>';
 }
 function dzHintHTML(q, show) {
-  if (!q.mv || !MV[q.mv] || testOf(q) !== 'SAT' || (S.sess && S.sess.mode === 'pert')) return '';
+  if (!q.mv || !MV[q.mv] || testOf(q) !== 'SAT' || (S.sess && (S.sess.mode === 'pert' || S.sess.pt))) return '';
   const m = MV[q.mv], open = S.dzHint === q.id;
   return '<div class="dzhint' + (open ? ' open' : '') + '"><button data-act="dz-hint" aria-expanded="' + open + '"><span class="dzhk">Desmos move</span>' + esc(m.n) + '<span class="chev" aria-hidden="true">▾</span></button>'
     + (open ? '<ol>' + m.how.map(h => '<li>' + fmt(h) + '</li>').join('') + '</ol><div class="dzhgo"><button class="btn small primary" data-act="dz-open">' + IC.graph + 'Open the pad</button>' + (show && q.dzs ? '<button class="btn small" data-act="dz-watch">' + IC.play + 'Watch it</button>' : '') + '</div>' : '') + '</div>';
@@ -4930,7 +6011,7 @@ function snippet(q) {
 }
 function qRow(q, set) {
   return '<li><button class="qrow" data-act="open" data-id="' + esc(q.id) + '" data-set="' + set + '">' + stDot(q.id)
-    + '<span style="min-width:0"><span class="qname">' + snippet(q) + '</span><span class="qmeta">' + (q.gen ? 'AI-made' : q.off ? 'Official · ' + esc(q.cbid) : esc(q.id)) + ' · ' + esc(SK[q.k].short) + (isFlag(q.id) ? ' · <span class="flagdot">marked</span>' : '') + '</span></span>'
+    + '<span style="min-width:0"><span class="qname">' + snippet(q) + '</span><span class="qmeta">' + (q.gen ? 'AI-made' : q.off ? 'Official · ' + esc(q.cbid) : esc(q.id)) + ' · ' + esc(SK[q.k].short) + (isFlag(q.id) ? ' · <span class="flagdot">marked</span>' : '') + (set === 'missed' ? whyTag(q.id) : '') + '</span></span>'
     + '<span class="qright">' + lvm(q.lv) + '</span></button></li>';
 }
 function bankHTML() {
@@ -4953,23 +6034,6 @@ function bankHTML() {
     + '</div>';
 }
 
-/* ---------- mistakes */
-function mistakesHTML() {
-  const ids = missedIds();
-  let h = '<div class="wrap">' + hubHTML('practice') + '<div class="ptitle"><h1>Mistakes</h1><p>Questions you got wrong on your latest try. Get one right and it leaves this list.</p></div>';
-  if (!ids.length) return h + '<div class="empty"><b>Nothing to fix right now</b>Missed questions land here so you can retry them.<div style="margin-top:14px"><button class="btn primary" data-act="weak">Practice my weak spots</button></div></div></div>';
-  const nv = ids.filter(id => Vid.has(QMAP.get(id))).length;
-  h += '<div class="listhead"><span>' + ids.length + ' to fix</span><span class="acts">' + (nv ? '<button class="btn small" data-act="v-list">' + IC.play + 'Math videos · ' + nv + '</button>' : '') + '<button class="btn small primary" data-act="retry-all">Retry all</button></span></div>';
-  const by = {}; for (const id of ids) { const q = QMAP.get(id); (by[q.k] = by[q.k] || []).push(q); }
-  const order = Object.keys(by).sort((a, b) => (skillTest(b) === 'PERT') - (skillTest(a) === 'PERT') || by[b].length - by[a].length);
-  for (const k of order) {
-    h += '<section class="mgroup"><header><h2>' + esc(SK[k].name) + ' · ' + by[k].length + ' <span class="sec">' + skillTest(k) + '</span></h2><div class="acts"><button class="btn small" data-act="lesson" data-k="' + k + '">Lesson</button><button class="btn small" data-act="retry-skill" data-k="' + k + '">Retry</button>'
-      + (S.ai ? '<button class="btn small" data-act="gen" data-k="' + k + '" data-id="' + esc(by[k][0].id) + '"' + (S.genBusy ? ' disabled' : '') + '>Make 3 new</button>' : '') + '</div></header>'
-      + '<ol class="qlist">' + by[k].map(q => qRow(q, 'missed')).join('') + '</ol></section>';
-  }
-  if (S.genBusy) h += genMsgHTML();
-  return h + '</div>';
-}
 
 /* ---------- words */
 function wordList() { return VOC.filter(w => S.words.only === 'all' || Store.vocab.words[w[0]] !== 'k'); }
@@ -5311,7 +6375,7 @@ function segsHTML(s) {
     const done = s.ids.filter(id => s.items[id].checked || (s.mode === 'timed' && (s.items[id].sel != null || s.items[id].input))).length;
     return '<div class="segbar"><i style="width:' + (done / n * 100).toFixed(1) + '%"></i></div>';
   }
-  let h = '<div class="segtrack"><span class="segkite" style="left:' + ((s.i + 0.5) / n * 100).toFixed(2) + '%">' + IC.kitesm + '</span><div class="segs" aria-hidden="true">';
+  let h = '<div class="segtrack"><span class="segkite" style="left:' + ((s.i + 0.5) / n * 100).toFixed(2) + '%">' + aggieHead() + '</span><div class="segs" aria-hidden="true">';
   for (let i = 0; i < n; i++) {
     const id = s.ids[i], it = id && s.items[id]; let cls = '';
     if (it) {
@@ -5341,11 +6405,11 @@ function practiceHTML() {
     + (s.combo >= 2 && s.mode === 'practice' ? '<span class="combo' + playCls('combo:' + s.id + ':' + s.combo) + '">' + s.combo + ' in a row</span>' : '')
     + (s.mode === 'review' ? '' : '<button class="iconbtn timer' + (timed && remaining() < 60 ? ' low' : '') + '" id="timer" data-act="hide-timer" aria-label="Timer, tap to hide">' + (s.hideTimer ? 'Show' : timerTxt) + '</button>')
     + (timed ? '<button class="iconbtn" data-act="navgrid" aria-label="All questions">' + IC.grid + '</button>' : '')
-    + (pert ? '' : '<button class="iconbtn" data-act="flag" aria-pressed="' + isFlag(q.id) + '" aria-label="Mark for review">' + IC.flag + '</button>')
+    + (pert ? '' : '<button class="iconbtn" data-act="flag" aria-pressed="' + (s.pt ? !!(s.marks && s.marks[q.id]) : isFlag(q.id)) + '" aria-label="Mark for review">' + IC.flag + '</button>')
     + '</div><div class="wrap wide segwrap">' + segsHTML(s) + '</div></div><div class="wrap wide">'
-    + '<div class="ptags"><span class="qnum" aria-label="Question ' + (s.i + 1) + '">' + (s.i + 1) + '</span><span class="skn">' + esc(SK[q.k].name) + '</span><span class="lvchip ' + q.lv + '">' + LV[q.lv] + '</span><span class="qidt">' + (q.gen ? '<span class="pill ai">AI-made</span>' : q.off ? '<span class="pill cb">Official</span> ' + esc(q.cbid) : esc(q.id)) + '</span>'
+    + '<div class="ptags"><span class="qnum" aria-label="Question ' + (s.i + 1) + '">' + (s.i + 1) + '</span>' + (s.pt ? '<span class="skn">' + esc(secName(sec)) + '</span>' : '<span class="skn">' + esc(SK[q.k].name) + '</span><span class="lvchip ' + q.lv + '">' + LV[q.lv] + '</span><span class="qidt">' + (q.gen ? '<span class="pill ai">AI-made</span>' : q.off ? '<span class="pill cb">Official</span> ' + esc(q.cbid) : esc(q.id)) + '</span>')
     + (test === 'PERT' && q.calc ? '<span class="pill">Calculator allowed</span>' : '')
-    + '<span class="tools">' + (pert ? '' : '<button class="btn small ghost" data-act="lesson" data-k="' + q.k + '">' + IC.lesson + 'Lesson</button>')
+    + '<span class="tools">' + (pert || s.pt ? '' : '<button class="btn small ghost" data-act="lesson" data-k="' + q.k + '">' + IC.lesson + 'Lesson</button>')
     + (isM && test === 'SAT' ? '<button class="btn small ghost" data-act="formulas">Formulas</button><button class="btn small ghost dzbtn" data-act="dz-open" aria-pressed="' + (Pad.isOpen() && Pad.key === 'q:' + q.id) + '">' + IC.graph + 'Desmos</button>' : '')
     + (isM && test === 'PERT' && (!pert || q.calc) ? '<button class="btn small ghost" data-act="calc" aria-pressed="' + !!(S.calc && S.calc.open) + '">' + IC.calc + 'Calculator</button>' : '')
     + '</span></div>' + dzHintHTML(q, show);
@@ -5375,6 +6439,7 @@ function practiceHTML() {
     h += '<div class="spr"><label for="spr-in">Your answer</label><input id="spr-in" class="' + cls.trim() + '" inputmode="text" autocomplete="off" spellcheck="false" maxlength="7" value="' + esc(it.input) + '"' + (show ? ' disabled' : '') + ' placeholder="e.g. 12 or 3/4">'
       + '<div class="prev" id="spr-prev">' + sprPreview(it.input) + '</div><div class="hint">Type a number, decimal, or fraction like 3/4. Use - for negatives.</div></div>';
   }
+  if (!show && s.mode === 'practice') h += hintHTML(q, it);
   if (show) {
     const right = q.t === 'mc' ? 'The answer is ' + LETTERS[q.a] + '.' : q.off && q.ans.length > 1 ? 'Accepted answers: ' + q.ans.map(esc).join(', ') + '.' : 'The answer is ' + esc(q.ans[0]) + '.';
     const answered = q.t === 'mc' ? it.sel != null : !!it.input;
@@ -5382,9 +6447,11 @@ function practiceHTML() {
     const cheer = cheers[(q.id.length + (it.nonce || 0)) % cheers.length];
     h += '<div class="verdict ' + (it.correct ? 'ok' : 'no') + playCls('v:' + q.id + ':' + (it.nonce || 0) + ':' + s.id) + '">'
       + (it.correct ? '<span class="vbadge">' + IC.check + '</span><span class="vtxt">' + cheer + '</span>' + (it.gxp ? '<span class="xpp">+' + it.gxp + ' XP</span>' : '') : (answered ? 'Not quite. ' : 'No answer. ') + right)
-      + (it.secs >= 1 ? '<span class="vt">' + clock(it.secs) + '</span>' : '') + '</div>'
-      + xpHTML(q, it);
-    if (S.ai) h += '<div class="more"><button class="btn small" data-act="tutor-open"' + (s.tutor[q.id] ? ' disabled' : '') + '>Ask the tutor</button><button class="btn small" data-act="gen" data-k="' + q.k + '" data-id="' + esc(q.id) + '"' + (S.genBusy ? ' disabled' : '') + '>Make 3 more like this</button>'
+      + (it.secs >= 1 ? '<span class="vt' + (test === 'SAT' && TARGET[sec] && it.secs > TARGET[sec] * 1.5 ? ' slow" title="The real SAT gives about ' + TARGET[sec] + ' seconds a question">' + clock(it.secs) + ' · aim for ' + clock(TARGET[sec]) : '">' + clock(it.secs)) + '</span>' : '') + '</div>'
+      + (!it.correct ? whyHTML(q) : '')
+      + xpHTML(q, it)
+      + (s.mode === 'practice' || s.mode === 'review' ? '<div class="more2"><button class="btn small" data-act="more-like"' + (S.moreBusy ? ' disabled' : '') + '>' + (S.moreBusy ? 'Finding more…' : '3 more like this') + '</button></div>' : '');
+    if (S.ai) h += '<div class="more"><button class="btn small" data-act="tutor-open"' + (s.tutor[q.id] ? ' disabled' : '') + '>Ask the tutor</button><button class="btn small" data-act="gen" data-k="' + q.k + '" data-id="' + esc(q.id) + '"' + (S.genBusy ? ' disabled' : '') + '>Write 3 new with AI</button>'
       + (q.gen ? '<button class="btn small ghost" data-act="gen-remove">Remove this question</button>' : '') + '</div>';
     else if (q.gen) h += '<div class="more"><button class="btn small ghost" data-act="gen-remove">Remove this question</button></div>';
     if (S.genBusy) h += genMsgHTML();
@@ -5397,7 +6464,7 @@ function practiceHTML() {
   let main;
   if (s.mode === 'practice') main = it.checked ? '<button class="btn primary" data-act="next">' + (s.i === s.ids.length - 1 ? 'Finish' : 'Next ›') + '</button>' : '<button class="btn primary" data-act="check"' + (canCheck(q, it) ? '' : ' disabled') + '>Check</button>';
   else if (pert) main = '<button class="btn primary" data-act="psubmit"' + (canCheck(q, it) ? '' : ' disabled') + '>Submit</button>';
-  else if (timed) main = s.i === s.ids.length - 1 ? '<button class="btn primary" data-act="finish-ask">Finish</button>' : '<button class="btn primary" data-act="next">Next ›</button>';
+  else if (timed) main = s.i === s.ids.length - 1 ? (s.pt ? '<button class="btn primary" data-act="navgrid">Check your work</button>' : '<button class="btn primary" data-act="finish-ask">Finish</button>') : '<button class="btn primary" data-act="next">Next ›</button>';
   else main = s.i === s.ids.length - 1 ? '<button class="btn primary" data-act="exit">Done</button>' : '<button class="btn primary" data-act="next">Next ›</button>';
   const hint = s.mode === 'review' ? '' : pert ? 'Keys: A–D to pick, Enter to submit' : (q.t === 'mc' ? 'Keys: A–D to pick, Enter to ' + (timed ? 'go on' : 'check') + (show ? ', N for the next step' : '') : 'Enter to ' + (timed ? 'go on' : 'check'));
   h += '<div class="pfoot"><div class="in">' + (pert ? '' : '<button class="btn" data-act="prev"' + (s.i === 0 ? ' disabled' : '') + ' aria-label="Previous question">‹</button>') + '<span class="grow hintline">' + hint + '</span>' + main + '</div></div>';
@@ -5517,14 +6584,14 @@ function modalHTML(still) {
       + '<div class="drow"><button class="btn" data-act="close">Cancel</button><button class="btn primary" data-act="timed-start">Start</button></div>';
   }
   else if (m.t === 'navgrid') {
-    const s = S.sess; title = 'All questions';
-    body = '<div class="navgrid">' + s.ids.map((id, i) => { const it = s.items[id]; const ans = it.sel != null || it.input; return '<button data-act="jump" data-i="' + i + '" class="' + (ans ? 'ans ' : '') + (i === s.i ? 'cur ' : '') + (isFlag(id) ? 'fl' : '') + '">' + (i + 1) + '</button>'; }).join('')
-      + '</div><p class="muted" style="font-size:13px;margin:12px 0 0">Shaded = answered. Dot = marked for review.</p><div class="drow"><button class="btn" data-act="close">Close</button><button class="btn primary" data-act="finish-ask">Finish set</button></div>';
+    const s = S.sess; title = s.pt ? 'Check your work' : 'All questions';
+    body = '<div class="navgrid">' + s.ids.map((id, i) => { const it = s.items[id]; const ans = it.sel != null || it.input; return '<button data-act="jump" data-i="' + i + '" class="' + (ans ? 'ans ' : '') + (i === s.i ? 'cur ' : '') + ((s.pt ? s.marks && s.marks[id] : isFlag(id)) ? 'fl' : '') + '">' + (i + 1) + '</button>'; }).join('')
+      + '</div><p class="muted" style="font-size:13px;margin:12px 0 0">Shaded = answered. Dot = marked for review.</p><div class="drow"><button class="btn" data-act="close">Close</button><button class="btn primary" data-act="finish-ask">' + (s.pt ? 'Submit module' : 'Finish set') + '</button></div>';
   }
   else if (m.t === 'finish') {
     const s = S.sess; const left = s.ids.filter(id => { const it = s.items[id]; return it.sel == null && !it.input; }).length;
-    title = 'Finish the timed set?';
-    body = '<p style="margin:0">' + (left ? left + ' question' + (left === 1 ? ' is' : 's are') + ' still blank and will count as wrong.' : 'Every question has an answer.') + ' You’ll see your score and explanations next.</p><div class="drow"><button class="btn" data-act="close">Keep working</button><button class="btn primary" data-act="finish">Finish</button></div>';
+    title = s.pt ? 'Submit this module?' : 'Finish the timed set?';
+    body = '<p style="margin:0">' + (left ? left + ' question' + (left === 1 ? ' is' : 's are') + ' still blank and will count as wrong.' : 'Every question has an answer.') + (s.pt ? ' You can’t come back to this module after you submit.' : ' You’ll see your score and explanations next.') + '</p><div class="drow"><button class="btn" data-act="close">Keep working</button><button class="btn primary" data-act="finish">' + (s.pt ? 'Submit' : 'Finish') + '</button></div>';
   }
   else if (m.t === 'leave') {
     const pert = S.sess && S.sess.mode === 'pert';
@@ -5544,12 +6611,20 @@ function modalHTML(still) {
       + (TTS ? '<fieldset><legend>Read aloud</legend><div class="choicegrp">' + g('voice', 'true', 'On') + g('voice', 'false', 'Off') + '</div><p class="help">Reads lesson and explanation steps out loud as they appear.</p></fieldset>' : '')
       + '<fieldset><legend>Text size</legend><div class="choicegrp">' + g('size', 'md', 'Normal') + g('size', 'lg', 'Large') + '</div></fieldset>'
       + '<fieldset><legend>Daily goal</legend><div class="choicegrp">' + g('goal', 10, '10 questions') + g('goal', 15, '15') + g('goal', 25, '25') + '</div></fieldset>'
-      + '<fieldset><legend>Your name, scores and PERT date</legend>' + meBox(true, true) + '<p class="help">Saved on this device only.</p></fieldset>'
+      + '<fieldset id="mefs"><legend>Your name, scores and test dates</legend>' + meBox(true, true) + '<p class="help">Saved on this device only.</p></fieldset>'
       + '<fieldset id="xfer"><legend>Move your progress</legend><p class="help" style="margin:0">Copy a code here, then paste it into Kite Prep on your other device, like the app on your phone. It adds to what’s there and never erases anything.</p>'
       + '<div class="xfer"><button class="btn small" data-act="xfer-copy">' + (S.xfer ? 'Copy it again' : 'Copy my progress code') + '</button></div>'
       + (S.xfer ? '<textarea class="xcode" id="xfer-out" readonly rows="3" aria-label="Your progress code">' + esc(S.xfer) + '</textarea><p class="help">If it didn’t copy, press and hold the code, tap Select All, then Copy.</p>' : '')
       + '<div class="xfer"><textarea class="xcode" id="xfer-in" rows="2" placeholder="Paste a progress code" aria-label="Paste a progress code" spellcheck="false" autocapitalize="off" autocomplete="off"></textarea><button class="btn small primary" data-act="xfer-load">Load it</button></div></fieldset>'
       + '</div><div class="drow"><button class="btn primary" data-act="close">Done</button></div>';
+  }
+  else if (m.t === 'pt-pause') {
+    title = 'Pause the test?';
+    body = '<p style="margin:0">Your answers and the time left are saved on this device. Pick it back up from Home or Tests. The real SAT doesn’t pause, so try to finish in one sitting when you can.</p><div class="drow"><button class="btn" data-act="close">Keep going</button><button class="btn primary" data-act="pt-pause">Pause</button></div>';
+  }
+  else if (m.t === 'pt-quit') {
+    title = 'Quit this practice test?';
+    body = '<p style="margin:0">This test won’t get a score. Answers from modules you already finished still count as practice.</p><div class="drow"><button class="btn" data-act="close">Keep the test</button><button class="btn primary" data-act="pt-quit">Quit test</button></div>';
   }
   else if (m.t === 'break') {
     title = 'Brain break';
@@ -5694,22 +6769,25 @@ function levelCheck() {
 function check() {
   const s = S.sess, q = curQ(), it = curIt(); if (!q || it.checked || !canCheck(q, it)) return;
   banked();
-  const before = xpTotal();
+  const before = xpTotal(), m0 = mLevel(q.k);
   it.correct = q.t === 'mc' ? it.sel === q.a : sprOk(q, it.input);
   it.checked = true; it.step = 1; it.nonce = (it.nonce || 0) + 1;
-  record(q, it.correct, q.t === 'mc' ? it.sel : it.input, it.secs);
+  record(q, it.correct, q.t === 'mc' ? it.sel : it.input, it.secs, it.hint);
   const cr = dzCredit(q, it);
   s.combo = it.correct ? (s.combo || 0) + 1 : 0;
   it.gxp = xpTotal() - before;
   S.fx = { qid: q.id, kind: it.correct ? 'ok' : 'no', xp: it.gxp };
   render();
-  levelCheck(); dzCreditToast(cr);
+  levelCheck(); dzCreditToast(cr); mUpToast(q.k, m0);
+  if (s.plan && s.ids.every(id => s.items[id].checked)) planDone(s.plan);
+  if (it.correct && s.combo === 5 && !s.mug) { s.mug = 1; setTimeout(eggMug, 400); }
   const nav = document.querySelector('#xpl .xnav') || document.querySelector('#xpl .stp'), v = app.querySelector('.verdict');
   ensureRange(v, nav || v, true);
   if (SET.voice) speak((it.correct ? 'Correct. ' : 'Not quite. ') + xStepText(q, 0));
 }
 function finishTimed() {
   const s = S.sess; if (!s || s.mode !== 'timed') return;
+  if (s.pt) { ptModuleDone(); return; }
   banked();
   s.used = s.limit - remaining();
   for (const id of s.ids) {
@@ -5726,10 +6804,11 @@ function finishTimed() {
 }
 function exitPractice() {
   const s = S.sess;
+  if (s && s.pt && s.mode === 'timed') { S.modal = { t: 'pt-pause' }; renderModal(); return; }
   if (s && (s.mode === 'timed' || (s.mode === 'pert' && s.ids.some(id => s.items[id].checked)))) { S.modal = { t: 'leave' }; renderModal(); return; }
   stopPlayback(); S.reading = null; S.xplay = null; Pad.close(); Vid.close();
   if (tutorCtl) tutorCtl.abort();
-  if (s && s.mode === 'review' && S.view === 'practice') { S.view = s.kind === 'pert' ? 'presults' : 'results'; S.mainAnim = true; render(); window.scrollTo(0, 0); return; }
+  if (s && s.mode === 'review' && S.view === 'practice') { S.view = s.kind === 'pert' ? 'presults' : s.kind === 'pt' ? 'ptrep' : 'results'; S.mainAnim = true; render(); window.scrollTo(0, 0); return; }
   let msg = '';
   if (s && s.mode === 'practice') { const done = s.ids.filter(id => s.items[id].checked); if (done.length >= 3) msg = 'Set done: ' + done.filter(id => s.items[id].correct).length + ' of ' + done.length + ' right.'; }
   S.sess = null; S.calc = null; S.view = S.ret && S.ret !== 'practice' && S.ret !== 'results' && S.ret !== 'presults' ? S.ret : 'home'; S.mainAnim = true; render(); window.scrollTo(0, 0);
@@ -5876,12 +6955,37 @@ function act(a, el) {
   const s = S.sess;
   switch (a) {
     case 'go': {
+      if (el.classList && el.classList.contains('brand')) eggLogoTap();
       stopPlayback(); Pad.close(); S.view = el.dataset.v; S.modal = null; S.mainAnim = true;
       if (el.dataset.sub) S.testSub = el.dataset.sub;
       if (S.view !== 'results' && S.view !== 'presults' && s && s.mode === 'review') S.sess = null;
       if (S.view === 'cb') cbIndex();
       render(); window.scrollTo(0, 0); break;
     }
+    case 'aggie': eggPet(); break;
+    case 'egg-win': eggWindowTap(); break;
+    case 'mskill': practiceSkill(el.dataset.k); break;
+    case 'plan-learn': { const k = el.dataset.k; if (!SK[k]) break; queue('progress', { plan: { [dayKey()]: { learn: 1, k, t: Date.now() } } }); render(); openLesson(k); break; }
+    case 'plan-prac': startPractice(weakSet(10, 'all', 'SAT'), 'Weak spots'); if (S.sess) S.sess.plan = 'prac'; break;
+    case 'rev-due': { const d = dueIds().slice(0, 10); if (!d.length) { toast('Nothing is due for review right now.'); break; } startPractice(d, 'Spaced review'); if (S.sess) S.sess.plan = 'rev'; break; }
+    case 'qotd': { const id = qotdId(); if (id) startPractice([id], 'Question of the day'); break; }
+    case 'hint': { const it = curIt(); if (it && !it.checked) { it.hint = true; softRefresh(); } break; }
+    case 'why': { const q = curQ(); if (!q) break; const v = el.dataset.v, cur = whyOf(q.id); queue('progress', { why: { [q.id]: { w: cur === v ? '' : v, t: Date.now() } } }); softRefresh(); break; }
+    case 'whyf': S.whyF = el.dataset.v; render(); break;
+    case 'more-like': moreLike(); break;
+    case 'ptopt': { const o = ptOpts(), k = el.dataset.key; o[k] = k === 'x' ? +el.dataset.v : el.dataset.v; lsSet(o, PT_OPTS); render(); break; }
+    case 'pt-quick': ptOpts().len = 'mini'; S.view = 'sat'; S.mainAnim = true; render(); window.scrollTo(0, 0); break;
+    case 'pt-start': if (!ptLoad()) ptStart(); break;
+    case 'pt-go': ptBegin(); break;
+    case 'pt-resume': S.view = 'pt'; S.mainAnim = true; render(); window.scrollTo(0, 0); break;
+    case 'pt-next': { const P = ptLoad(); if (!P) break; P.stage = P.mods[ptKey()] ? 'ready' : 'load'; ptSave(); render(); if (P.stage === 'load') ptPrepare(); break; }
+    case 'pt-pause': ptPause(); break;
+    case 'pt-quit-ask': S.modal = { t: 'pt-quit' }; renderModal(); break;
+    case 'pt-quit': ptClear(); S.sess = null; S.modal = null; S.view = 'sat'; S.mainAnim = true; render(); window.scrollTo(0, 0); break;
+    case 'pt-retry': S.ptErr = null; render(); ptPrepare(); break;
+    case 'pt-kite': { const P = ptLoad(); if (!P) break; P.len = 'mini'; P.src = 'kite'; P.note = 'This test uses Kite’s own questions.'; P.mods = {}; S.ptErr = null; ptSave(); render(); ptPrepare(); break; }
+    case 'pt-rep': S.ptRep = el.dataset.v; S.view = 'ptrep'; S.mainAnim = true; render(); window.scrollTo(0, 0); break;
+    case 'pt-review': { const T = Store.progress.tests || {}, rep = T[S.ptRep] || lastTest(); if (rep) ptReview(rep, +el.dataset.i || 0); break; }
     case 'tsub': S.testSub = el.dataset.v; render(); break;
     case 'gpmode': S.gpMode = el.dataset.v; S.gpPaper = null; render(); window.scrollTo(0, 0); break;
     case 'gpopen': S.gpPaper = el.dataset.v; S.gpDoc = 'A'; render(); window.scrollTo(0, 0); break;
@@ -5922,19 +7026,20 @@ function act(a, el) {
       const box = el.closest('[data-me]'); if (!box) break;
       const get = n => { const f = box.querySelector('[name="' + n + '"]'); return f ? f.value.trim() : null; };
       const me = Object.assign({}, SET.me || {}), num = (v, lo, hi) => { const x = Math.round(+v / 10) * 10; return v && x >= lo && x <= hi ? x : null; };
-      const rw = get('rw'), m = get('math'), g = get('goal'), pd = get('pert'), nm = get('name');
+      const rw = get('rw'), m = get('math'), g = get('goal'), pd = get('pert'), nm = get('name'), sd = get('sat');
       if (nm !== null) { const x = nm.replace(/\s+/g, ' ').slice(0, 24); if (x) me.name = x; else delete me.name; }
       if (rw !== null) { const x = num(rw, 200, 800); if (x) me.rw = x; else if (!rw) delete me.rw; }
       if (m !== null) { const x = num(m, 200, 800); if (x) me.math = x; else if (!m) delete me.math; }
       if (g !== null) { const x = num(g, 400, 1600); if (x) me.goal = x; else if (!g) delete me.goal; }
       if (pd !== null) { if (/^\d{4}-\d{2}-\d{2}$/.test(pd)) me.pert = pd; else if (!pd) delete me.pert; }
+      if (sd !== null) { if (/^\d{4}-\d{2}-\d{2}$/.test(sd)) me.sat = sd; else if (!sd) delete me.sat; }
       SET.me = me; saveSet(); refreshMe(); toast('Saved');
       if (S.modal) renderModal(); render();
       break;
     }
     case 'v-open': { const q = curQ(); if (q) Vid.open(q); break; }
     case 'v-list': { const ids = missedIds().filter(id => Vid.has(QMAP.get(id))); if (ids.length) Vid.open(QMAP.get(ids[0]), { list: ids, idx: 0 }); break; }
-    case 'settings': S.xfer = null; S.modal = { t: 'settings' }; renderModal(); if (el.dataset.v === 'xfer') { const f = document.getElementById('xfer'); if (f) f.scrollIntoView({ block: 'start' }); } break;
+    case 'settings': S.xfer = null; S.modal = { t: 'settings' }; renderModal(); if (el.dataset.v) { const f = document.getElementById(el.dataset.v === 'me' ? 'mefs' : el.dataset.v); if (f) f.scrollIntoView({ block: 'start' }); } break;
     case 'xfer-copy': {
       const code = progressCode(); S.xfer = code;
       let copied = null;
@@ -5978,11 +7083,11 @@ function act(a, el) {
     case 'bsec': S.bank.sec = el.dataset.v; if (S.bank.skill !== 'all' && S.bank.sec !== 'all' && DOM[SK[S.bank.skill].dom].sec !== S.bank.sec) S.bank.skill = 'all'; render(); break;
     case 'practice-bank': startPractice(bankFiltered().map(q => q.id), (S.bank.test === 'PERT' ? 'PERT' : 'SAT') + ' question bank'); break;
     case 'open': {
-      const set = el.dataset.set === 'missed' ? missedIds() : bankFiltered().map(q => q.id);
+      const set = el.dataset.set === 'missed' ? mistakeList() : bankFiltered().map(q => q.id);
       const ids = set.includes(el.dataset.id) ? set : [el.dataset.id];
       startPractice(ids, el.dataset.set === 'missed' ? 'Mistakes' : 'Question bank', ids.indexOf(el.dataset.id)); break;
     }
-    case 'retry-all': startPractice(missedIds(), 'Mistakes'); break;
+    case 'retry-all': startPractice(mistakeList(), 'Mistakes'); break;
     case 'cbsec': { CB.f.sec = el.dataset.v; if (SK[CB.f.skill] && DOM[SK[CB.f.skill].dom].sec !== CB.f.sec) CB.f.skill = 'weak'; cbSaveF(); render(); break; }
     case 'cb-go': cbStart(+el.dataset.n || 10); break;
     case 'cb-retry': cbIndex(true); render(); break;
@@ -6003,7 +7108,7 @@ function act(a, el) {
       if (pert && s.ids.some(id => s.items[id].checked)) { finishPert(); break; }
       S.sess = null; S.calc = null; S.view = pert ? 'pert' : 'home'; S.mainAnim = true; render(); break;
     }
-    case 'flag': { const q = curQ(); if (q) { queue('progress', { flags: { [q.id]: !isFlag(q.id) } }); el.setAttribute('aria-pressed', String(isFlag(q.id))); } break; }
+    case 'flag': { const q = curQ(); if (q && s && s.pt) { s.marks = s.marks || {}; s.marks[q.id] = !s.marks[q.id]; el.setAttribute('aria-pressed', String(!!s.marks[q.id])); break; } if (q) { queue('progress', { flags: { [q.id]: !isFlag(q.id) } }); el.setAttribute('aria-pressed', String(isFlag(q.id))); } break; }
     case 'hide-timer': s.hideTimer = !s.hideTimer; tick(); break;
     case 'navgrid': S.modal = { t: 'navgrid' }; renderModal(); break;
     case 'finish-ask': S.modal = { t: 'finish' }; renderModal(); break;
@@ -6121,6 +7226,16 @@ document.addEventListener('keydown', e => {
 /* ================= timer + break ================= */
 function tick() {
   const s = S.sess;
+  if (S.view === 'pt' && PT && PT.stage === 'break') {
+    const left = (PT.breakEnds - Date.now()) / 1000, b = document.getElementById('ptbreak');
+    if (b) b.textContent = clock(Math.max(0, left));
+    if (left <= 0 && !PT.breakOver && !S.modal) { PT.breakOver = 1; ptSave(); render(); }
+  }
+  if (s && s.pt && S.view === 'practice' && s.mode === 'timed') {
+    const r = remaining();
+    if (!s.warned5 && r <= 300 && r > 1 && s.limit > 600) { s.warned5 = true; toast('5 minutes left in this module.'); }
+    if (Date.now() - (s.ptSaved || 0) > 5000) ptSnap();
+  }
   if (S.modal && S.modal.t === 'break') {
     const b = document.getElementById('btimer'), left = (S.modal.ends - Date.now()) / 1000;
     if (left <= 0) { S.modal = null; renderModal(); toast('Break’s over. You’ve got this.'); }
@@ -6130,7 +7245,7 @@ function tick() {
   const el = document.getElementById('timer');
   if (s.mode === 'timed') {
     const r = remaining();
-    if (r <= 0) { finishTimed(); toast('Time’s up. Here’s how you did.'); return; }
+    if (r <= 0) { const wasPt = !!s.pt; finishTimed(); toast(wasPt ? 'Time’s up for this module.' : 'Time’s up. Here’s how you did.'); return; }
     if (el) { el.textContent = s.hideTimer ? 'Show' : clock(r); el.classList.toggle('low', r < 60); }
   } else if (el) {
     const it = curIt(); if (!it) return;
@@ -6158,13 +7273,17 @@ function boot(data) {
     const d = daysUntil(PERT_DAY);
     if (d >= 0 && d <= 2) S.view = 'pert';
   }
+  ptLoad();
+  if (S.sess && S.sess.pt && !(PT && PT.mods[S.sess.pt])) { S.sess = null; if (S.view === 'practice') S.view = 'sat'; }
+  if (PT && PT.stage === 'mod' && !(S.sess && S.sess.pt)) { PT.stage = 'ready'; PT.paused = 1; ptSave(); }
+  if ((S.view === 'pt' && !PT) || (S.view === 'ptrep' && !lastTest())) S.view = 'sat';
   lastLevel = levelOf(xpTotal());
   render();
   initDb();
   sampler().then(fn => { S.ai = typeof fn === 'function'; if (S.ai) softRefresh(); });
   setTimeout(() => { Pad.prefetch(); }, 2500);
   setTimeout(cbWarm, 4000);
-  if (window.__dzTest) window.__dz = { Vid, Pad, DZ, QMAP, DZD, MV, S: () => S, Store, openPadFor, watchDz, demoMove, drillMove, startDzSprint, dzLevel, dzState, act: (a, data) => { const b = document.createElement('button'); b.dataset.act = a; Object.assign(b.dataset, data || {}); app.appendChild(b); b.click(); b.remove(); } };
+  if (window.__dzTest) window.__dz = { Vid, Pad, DZ, QMAP, DZD, MV, S: () => S, Store, openPadFor, watchDz, demoMove, drillMove, startDzSprint, dzLevel, dzState, ptLoad, mLevels, dueIds, qotdId, lastTest, planInfo, Egg, Q: id => QMAP.get(id), mReset: () => { MCACHE = null; }, act: (a, data) => { const b = document.createElement('button'); b.dataset.act = a; Object.assign(b.dataset, data || {}); app.appendChild(b); b.click(); b.remove(); } };
 }
 const hot = window.claude && window.claude.hot;
 try { if (hot && typeof hot.snapshot === 'function') hot.snapshot(hotState); } catch (e) { /* optional */ }

@@ -1,6 +1,8 @@
 # Kite Prep
 
-SAT and PERT practice: a Bluebook-style question bank, a Desmos Lab with replays and a practice pad, animated videos for every math question, PERT test-day prep, and word cards. Your progress, scores, and test date stay on your device.
+SAT and PERT practice with Aggie, a black cat who climbs her cat tree as you get questions right: adaptive SAT practice tests built like Bluebook (an easier or harder Module 2 based on Module 1, with an estimated score and a breakdown), a daily study plan, Khan-style mastery levels for every SAT skill, spaced review of missed questions, a "why did I miss it" error log, step-by-step hints, a question of the day, a Bluebook-style question bank, a Desmos Lab with replays and a practice pad, animated videos for every math question, PERT test-day prep, and word cards. Aggie also hides a few easter eggs. Your progress, scores, and test dates stay on your device.
+
+Practice test scores are Kite Prep's own estimates, not official College Board scores.
 
 The Official tab in Practice loads real questions, with explanations, from College Board's free SAT Suite Question Bank. They come straight from College Board when you ask for them; none of them are stored in this repo. The Strategies page summarizes methods from [James Lu SAT](https://www.youtube.com/@JamesLuSAT) on YouTube and links his videos. Kite Prep isn't connected to College Board or James Lu.
 
