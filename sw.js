@@ -1,5 +1,5 @@
 /* Kite Prep offline cache. The app itself is network-first so updates show up; everything else is cache-first. */
-const V = 'kite-v7';
+const V = 'kite-v8';
 const CORE = ['index.html','manifest.webmanifest', 'vendor/jquery.min.js', 'vendor/mathquill.min.js',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png', 'icons/favicon.svg', 'fonts/fonts.css',
   'fonts/bricolage-grotesque-latin-opsz-normal.woff2', 'fonts/inter-latin-wght-normal.woff2', 'fonts/inter-greek-wght-normal.woff2', 'fonts/source-serif-4-latin-opsz-normal.woff2', 'fonts/source-serif-4-latin-opsz-italic.woff2', 'fonts/ibm-plex-mono-latin-400-normal.woff2', 'fonts/ibm-plex-mono-latin-500-normal.woff2', 'fonts/ibm-plex-mono-latin-600-normal.woff2'];
