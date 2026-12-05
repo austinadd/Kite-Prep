@@ -2,13 +2,13 @@
   "name": "Kite Prep",
   "short_name": "Kite Prep",
   "id": "./",
-  "description": "SAT and PERT practice with adaptive practice tests, a Desmos Lab, animated math videos, and Aggie the cat.",
+  "description": "SAT, ACT, PERT, and CLEP Precalculus practice with timed practice tests, a Desmos Lab, animated math videos, and Aggie the cat.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#FBF6EF",
-  "theme_color": "#F6E9DA",
+  "background_color": "#F6F6F9",
+  "theme_color": "#FFFFFF",
   "categories": [
     "education"
   ],
